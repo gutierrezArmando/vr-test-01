@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8ked8i4ebi52"
-path.s3tc="res://.godot/imported/CoolMountainGerardo_Cuadricula_UV.png-b53b4ad4fbfb95c5982a223a93929487.s3tc.ctex"
+uid="uid://bwp4csj2u116m"
+path.s3tc="res://.godot/imported/CoolMountainGerardo_Cuadricula_UV.png-dc09540c64d741ebf05c61b89d8ffae2.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/CoolMountainGerardo/CoolMountainGerardo_Cuadricula_UV.png"
-dest_files=["res://.godot/imported/CoolMountainGerardo_Cuadricula_UV.png-b53b4ad4fbfb95c5982a223a93929487.s3tc.ctex"]
+source_file="res://assets/CoolMountainGerardo/TexturasCoolMountainGerardo/CoolMountainGerardo_Cuadricula_UV.png"
+dest_files=["res://.godot/imported/CoolMountainGerardo_Cuadricula_UV.png-dc09540c64d741ebf05c61b89d8ffae2.s3tc.ctex"]
 
 [params]
 

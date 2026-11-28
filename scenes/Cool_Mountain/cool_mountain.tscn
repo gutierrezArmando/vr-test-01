@@ -1,6 +1,5 @@
-[gd_scene load_steps=33 format=3 uid="uid://bkorlkwf5rm4s"]
+[gd_scene load_steps=32 format=3 uid="uid://bkorlkwf5rm4s"]
 
-[ext_resource type="PackedScene" uid="uid://gj6bvd87qab1" path="res://assets/CoolMountainGerardo/CoolMountainGerardo.blend" id="1_sh3jx"]
 [ext_resource type="Texture2D" uid="uid://cmoe8qtahbifp" path="res://assets/CoolMountainGerardo/TexturasCoolMountainGerardo/CoolMountainGerardo_MatTextura_BaseColor.png" id="2_ia6r6"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_51efm"]
@@ -93,7 +92,7 @@ albedo_texture = ExtResource("2_ia6r6")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b88rt"]
 albedo_texture = ExtResource("2_ia6r6")
 
-[node name="CoolMountainGerardo" instance=ExtResource("1_sh3jx")]
+[node name="CoolMountainGerardo"]
 
 [node name="BalaustradaDer" parent="CCM_Room" index="0"]
 material_override = SubResource("StandardMaterial3D_51efm")
