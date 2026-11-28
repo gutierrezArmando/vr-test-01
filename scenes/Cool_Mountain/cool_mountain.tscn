@@ -1,0 +1,186 @@
+[gd_scene load_steps=33 format=3 uid="uid://bkorlkwf5rm4s"]
+
+[ext_resource type="PackedScene" uid="uid://gj6bvd87qab1" path="res://assets/CoolMountainGerardo/CoolMountainGerardo.blend" id="1_sh3jx"]
+[ext_resource type="Texture2D" uid="uid://cmoe8qtahbifp" path="res://assets/CoolMountainGerardo/TexturasCoolMountainGerardo/CoolMountainGerardo_MatTextura_BaseColor.png" id="2_ia6r6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_51efm"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yrfjo"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qo1wh"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_byfq6"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vbrhm"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skemu"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v8yed"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sh3jx"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1su64"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opmie"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_04wtr"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ilcn5"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjfie"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_es0k3"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hyte6"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qgas6"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_22438"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xyamr"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i41ci"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ia6r6"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h8e01"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mdopd"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u6fiv"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5h236"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_emiih"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k8bhj"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x08rk"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_guaj0"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q2xqs"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b88rt"]
+albedo_texture = ExtResource("2_ia6r6")
+
+[node name="CoolMountainGerardo" instance=ExtResource("1_sh3jx")]
+
+[node name="BalaustradaDer" parent="CCM_Room" index="0"]
+material_override = SubResource("StandardMaterial3D_51efm")
+
+[node name="BalaustradaIzq" parent="CCM_Room" index="1"]
+material_override = SubResource("StandardMaterial3D_yrfjo")
+
+[node name="Banca" parent="CCM_Room" index="2"]
+material_override = SubResource("StandardMaterial3D_qo1wh")
+
+[node name="CuadroCentro" parent="CCM_Room" index="3"]
+material_override = SubResource("StandardMaterial3D_byfq6")
+
+[node name="CuadroDer" parent="CCM_Room" index="4"]
+material_override = SubResource("StandardMaterial3D_vbrhm")
+
+[node name="CuadroIzq" parent="CCM_Room" index="5"]
+material_override = SubResource("StandardMaterial3D_skemu")
+
+[node name="Escalera" parent="CCM_Room" index="6"]
+material_override = SubResource("StandardMaterial3D_v8yed")
+
+[node name="Letrero" parent="CCM_Room" index="7"]
+material_override = SubResource("StandardMaterial3D_sh3jx")
+
+[node name="MuroDer" parent="CCM_Room" index="8"]
+material_override = SubResource("StandardMaterial3D_1su64")
+
+[node name="MuroFondo" parent="CCM_Room" index="9"]
+material_override = SubResource("StandardMaterial3D_opmie")
+
+[node name="MuroFrenteBajo" parent="CCM_Room" index="10"]
+material_override = SubResource("StandardMaterial3D_04wtr")
+
+[node name="MuroFrenteDer" parent="CCM_Room" index="11"]
+material_override = SubResource("StandardMaterial3D_ilcn5")
+
+[node name="MuroFrenteIzq" parent="CCM_Room" index="12"]
+material_override = SubResource("StandardMaterial3D_pjfie")
+
+[node name="MuroIzq" parent="CCM_Room" index="13"]
+material_override = SubResource("StandardMaterial3D_es0k3")
+
+[node name="MuroLetrero" parent="CCM_Room" index="14"]
+material_override = SubResource("StandardMaterial3D_hyte6")
+
+[node name="MuroMarcoDer" parent="CCM_Room" index="15"]
+material_override = SubResource("StandardMaterial3D_qgas6")
+
+[node name="MuroMarcoIzq" parent="CCM_Room" index="16"]
+material_override = SubResource("StandardMaterial3D_22438")
+
+[node name="PanelDer" parent="CCM_Room" index="17"]
+material_override = SubResource("StandardMaterial3D_xyamr")
+
+[node name="PanelIzq" parent="CCM_Room" index="18"]
+material_override = SubResource("StandardMaterial3D_i41ci")
+
+[node name="PisoAlto" parent="CCM_Room" index="19"]
+material_override = SubResource("StandardMaterial3D_ia6r6")
+
+[node name="PisoBajo" parent="CCM_Room" index="20"]
+material_override = SubResource("StandardMaterial3D_h8e01")
+
+[node name="Plataforma" parent="CCM_Room" index="21"]
+material_override = SubResource("StandardMaterial3D_mdopd")
+
+[node name="RampaDer" parent="CCM_Room" index="22"]
+material_override = SubResource("StandardMaterial3D_u6fiv")
+
+[node name="RampaIzq" parent="CCM_Room" index="23"]
+material_override = SubResource("StandardMaterial3D_5h236")
+
+[node name="Techo" parent="CCM_Room" index="24"]
+material_override = SubResource("StandardMaterial3D_emiih")
+
+[node name="TunelChaflanDer" parent="CCM_Room" index="25"]
+material_override = SubResource("StandardMaterial3D_k8bhj")
+
+[node name="TunelChaflanIzq" parent="CCM_Room" index="26"]
+material_override = SubResource("StandardMaterial3D_x08rk")
+
+[node name="TunelLadoDer" parent="CCM_Room" index="27"]
+material_override = SubResource("StandardMaterial3D_guaj0")
+
+[node name="TunelLadoIzq" parent="CCM_Room" index="28"]
+material_override = SubResource("StandardMaterial3D_q2xqs")
+
+[node name="TunelTecho" parent="CCM_Room" index="29"]
+material_override = SubResource("StandardMaterial3D_b88rt")

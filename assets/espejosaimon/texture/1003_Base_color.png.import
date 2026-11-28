@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bglmuysgrfjlr"
-path="res://.godot/imported/1003_Base_color.png-a08d73b56a56d1d7e7e4c8afee93fd46.ctex"
+path="res://.godot/imported/1003_Base_color.png-f92b7641eb7bc892dc7d4bb5a6716705.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://asset/espejoSaimon/texture/1003_Base_color.png"
-dest_files=["res://.godot/imported/1003_Base_color.png-a08d73b56a56d1d7e7e4c8afee93fd46.ctex"]
+source_file="res://assets/espejosaimon/texture/1003_Base_color.png"
+dest_files=["res://.godot/imported/1003_Base_color.png-f92b7641eb7bc892dc7d4bb5a6716705.ctex"]
 
 [params]
 

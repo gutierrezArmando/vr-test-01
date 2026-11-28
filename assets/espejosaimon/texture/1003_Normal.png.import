@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cusbkcnrrn1le"
-path="res://.godot/imported/1003_Normal.png-898afaf862a75dedffab07b8776097bf.ctex"
+path="res://.godot/imported/1003_Normal.png-e958d906909483ab645cccd632123561.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://asset/espejoSaimon/texture/1003_Normal.png"
-dest_files=["res://.godot/imported/1003_Normal.png-898afaf862a75dedffab07b8776097bf.ctex"]
+source_file="res://assets/espejosaimon/texture/1003_Normal.png"
+dest_files=["res://.godot/imported/1003_Normal.png-e958d906909483ab645cccd632123561.ctex"]
 
 [params]
 
