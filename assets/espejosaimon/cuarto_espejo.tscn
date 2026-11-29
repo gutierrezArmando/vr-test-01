@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://dtc1edeeklrq6"]
-
-[ext_resource type="PackedScene" uid="uid://dhfpx6qmntw2m" path="res://asset/espejoSaimon/Cuarto Espejo.glb" id="1_j5g38"]
-
-[node name="Cuarto Espejo" unique_id=1951686307 instance=ExtResource("1_j5g38")]
