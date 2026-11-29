@@ -1,0 +1,298 @@
+[gd_scene format=4 uid="uid://cmo55dhcvoo4p"]
+
+[ext_resource type="PackedScene" uid="uid://dxw2lfo8k1qcf" path="res://assets/patioTrasero/PatioTrasero.glb" id="1_n33hk"]
+[ext_resource type="Texture2D" uid="uid://bu7fjd34ftqfs" path="res://assets/patioTrasero/patioTraseroTexturas/Material.001_Base_color_1001.png" id="2_yyeta"]
+[ext_resource type="Texture2D" uid="uid://dw6lj2a6slwj5" path="res://assets/patioTrasero/patioTraseroTexturas/Material.001_Metallic_1001.png" id="3_iojpo"]
+[ext_resource type="Texture2D" uid="uid://gkw7idrxcdl" path="res://assets/patioTrasero/patioTraseroTexturas/Material.001_Normal_1001.png" id="4_76bg4"]
+[ext_resource type="Texture2D" uid="uid://d3vscl70gj6dg" path="res://assets/patioTrasero/patioTraseroTexturas/Material.001_Roughness_1001.png" id="5_kqak8"]
+[ext_resource type="Texture2D" uid="uid://d1c123qycba32" path="res://assets/patioTrasero/PatioTrasero_Image_7.png" id="6_u7atd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6t2k"]
+albedo_texture = ExtResource("2_yyeta")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a55ni"]
+load_path = "res://.godot/imported/Material.001_Base_color_1001.png-1cf7fa4225c48574f7e636a1c215c900.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arkcl"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w5122"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xhnjp"]
+load_path = "res://.godot/imported/Material.001_Base_color_1001.png-1cf7fa4225c48574f7e636a1c215c900.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w3qe3"]
+albedo_texture = SubResource("CompressedTexture2D_xhnjp")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp3oh"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y8tnb"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mxhqi"]
+albedo_texture = SubResource("CompressedTexture2D_xhnjp")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yh4mx"]
+albedo_texture = ExtResource("6_u7atd")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ojnu5"]
+load_path = "res://.godot/imported/Material.001_Base_color_1001.png-1cf7fa4225c48574f7e636a1c215c900.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qs75l"]
+albedo_texture = SubResource("CompressedTexture2D_ojnu5")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8rl4m"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_li3vd"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8odg3"]
+albedo_texture = SubResource("CompressedTexture2D_xhnjp")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xcwd4"]
+albedo_texture = SubResource("CompressedTexture2D_a55ni")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7t21q"]
+load_path = "res://.godot/imported/Material.001_Base_color_1001.png-1cf7fa4225c48574f7e636a1c215c900.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xphce"]
+albedo_texture = SubResource("CompressedTexture2D_7t21q")
+metallic = 1.0
+metallic_texture = ExtResource("3_iojpo")
+roughness_texture = ExtResource("5_kqak8")
+normal_enabled = true
+normal_texture = ExtResource("4_76bg4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sxmr7"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1hl3x"]
+_surfaces = [{
+"aabb": AABB(-1, -18.204632, -1.0000001, 1, 19.204624, 2.0000002),
+"format": 34896613377,
+"index_count": 60,
+"index_data": PackedByteArray("CAAJAAoACwAKAAkACwAMAAoADQAKAAwADQAIAAoADgALAAkACAAOAAkADgAIAA0ADgAPAAsADgANAA8AAAABAAIAAwACAAEAAwAEAAIABQACAAQABQAAAAIABgADAAEAAAAGAAEABgAAAAUABgAHAAMABgAFAAcA"),
+"lods": [1.5362308, PackedByteArray("AAABAAIAAwACAAEAAwAEAAIABQACAAQABQAAAAIABgADAAEAAAAGAAEABgAAAAUABgAHAAMABgAFAAcA")],
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("RAAAAHr2AABEALztpQAAAEQAvO169gAAaXy87aUAAABpfLztevYAAGl8AAB69gAARAAAAKUAAABpfAAApQAAAAAAVuX//wAAAAD//wAAAAAAAP////8AAP////8AAAAA////////AAD//1bl//8AAAAAVuUAAAAA//9W5QAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_n88l7"]
+resource_name = "PatioTrasero_Cube_008"
+_surfaces = [{
+"aabb": AABB(-1, -18.204632, -1.0000001, 1, 19.204624, 2.0000002),
+"attribute_data": PackedByteArray("wCFPdzIwdP3AIXT9MjBPd2Y+T3cMQnT9Zj50/QxCT3fU9dXEL/JH0y/y1cTU9UfT1PV8Gi/y7igv8nwa1PXuKHk1T3cfOXT9eTV0/R85T3ec6jD9kdsl7pzqJe6R2zD9Rez9mcrzCKlF7AipyvP9mdT1FIVP7h+UT+4UhdT1H5RjrB8I3aQqF92kHwhjrCoXm5cfCCCfKheblyoXIJ8fCA=="),
+"format": 34896613399,
+"index_count": 60,
+"index_data": PackedByteArray("FAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAAAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEA"),
+"lods": [1.5362308, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEA")],
+"material": SubResource("StandardMaterial3D_sxmr7"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 40,
+"vertex_data": PackedByteArray("RAAAAHr2//9EALztpQD//0QAvO169v//RAAAAKUA//9pfAAAevb//0QAvO169v//aXy87Xr2//9EAAAAevb//2l8vO2lAP+/RAC87Xr2/79EALztpQD/v2l8vO169v+/RAAAAKUA//9pfAAAevb//2l8AAClAP//RAAAAHr2//9EAAAApQD//2l8vO2lAP//RAC87aUA//9pfAAApQD//wAAVuX///+/AAD//wAA/78AAP//////vwAAVuUAAP+///9W5f////8AAP//////////////////AABW5f//////////AAD/vwAA//////+/AAD//wAA/7//////////vwAAVuUAAP////9W5f///////1blAAD//wAAVuX/////AABW5QAA////////AAD//wAA//8AAP////9W5QAA////P/9//z//f/8//3//P/9//3//f/9//3//f/9//3//f////3////9/////f////3//f/8//3//P/9//z//f/8/////f////3////9/////f/9/////f////3////9/////f/9//3//f/9//3//f/9/////f////3////9/////f/9//z//f/8//3//P/9//z////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_1hl3x")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nf65k"]
+resource_name = "Material.001"
+cull_mode = 2
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_haxab"]
+_surfaces = [{
+"aabb": AABB(-0.6704347, -1.9867973, -16.142578, 3.389772, 1.9780298, 18.888557),
+"format": 34896613377,
+"index_count": 66,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEABAACAAEAAwAFAAQABgACAAQABAAHAAgABAAIAAYABgAIAAkAAgAGAAoABgAJAAsACgAGAAsACwAJAAwACwAMAA0ACgALAA0ADQAMAA4ADQAOAA8ADwAQAA0ACgANABAADwARABAAEQAKABAAEQASAAoA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 19,
+"vertex_data": PackedByteArray("AABjZQAAAAD/////AAAAAAAA//8AAAAA//9jZQAAAAD/////IxEAAP//Y2VsDwAARKD//5crAADK+jMStBAAAOKaIwolKwAAFpMAALW/AAAAAP////8AALCY//8twAAA8vpWGTnRAAD/////pdEAAFT+Sxmc0gAA//9jZb/SAAD///////8AAP//Y2X//wAAAABjZf//AAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_rjd01"]
+resource_name = "PatioTrasero_Cube"
+_surfaces = [{
+"aabb": AABB(-0.6704347, -1.9867973, -16.142578, 3.389772, 1.9780298, 18.888557),
+"attribute_data": PackedByteArray("fLEWbIColYWAqBZsfLGVhZc3JQmdLlwSnS5BCZc3VxGwu5K3tLIR0bSykrewuxHRDRzqeI4CZ28NHGdvhBKZh44Cef3DEQ7aDRzA4w0cef1Uu6aXWrLOr1qyLJdUu7KvfLVkKsS/XR3Ev8cqfLWBG55Hcp0xVhuu5EdBrnNVTp1asiyXwb+Rl1S7ppfEv+6W5EdBrjFWSP1NR2/9MVYbrg=="),
+"format": 34896613399,
+"index_count": 66,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADwANAAwADQAPABAAEAAPABEAEAARABIAEAASABMAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUA"),
+"material": SubResource("StandardMaterial3D_nf65k"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 40,
+"vertex_data": PackedByteArray("AABjZQAA////////AAD//wAA//8AAP////9jZQAA/////2NlAACi1f////8jEaLV/////wAAotX//2NlbA+i1f//Y2X///+/AAD//////7//////////vwAAY2X///+//////yMR/78AAP//AAD/v/////8AAP+/RKD//5cr/78AAP//////v7CY//8twP+//////6XR/7//////////v///Y2W/0qLV////////otX/////pdGi1f//Y2X//6LVsJj//y3A6P/y+lYZOdHo//////+l0ej/FpMAALW/6P//////IxGfyuKaIwolK5/KRKD//5crn8rK+jMStBCfyv////+l0TrgVP5LGZzSOuD//2Nlv9I64PL6Vhk50TrgRKD//5cr2tUWkwAAtb/a1bCY//8twNrV4pojCiUr2tX/P/+//z//v/8//7//P/+/2KqyVdiqslXYqrJV2KqyVf9//3//f/9//3//f/9//3////9//v//f////3/+//9//v//f/7//3/+//9/////f9iqslXYqrJV2KqyVdiqslV4AW2leAFtpXgBbaV4AW2lC6ACXgugAl4LoAJeC6ACXm6vXU9ur11Pbq9dT26vXU9gqb9UYKm/VGCpv1Rgqb9U")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_haxab")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jxgr0"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_dcfia"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 1e-05, 2),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP//AAD//wAAAAAAAP//AAD//wAAAAAAAAAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qnblj"]
+resource_name = "PatioTrasero_Plane_001"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 1e-05, 2),
+"attribute_data": PackedByteArray("ltzQw6Hr29KW3NvSoevQww=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_jxgr0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP//VNX//wAAAABU1f//AAD//1TVAAAAAAAAVNVU1aoqVNWqKlTVqipU1aoq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_dcfia")
+
+[node name="PatioTrasero" unique_id=787397227 instance=ExtResource("1_n33hk")]
+
+[node name="Patio" parent="." index="0" unique_id=951743382]
+material_override = SubResource("StandardMaterial3D_f6t2k")
+
+[node name="Puerta" parent="." index="1" unique_id=1934613827]
+transform = Transform3D(1.0499836, 0, 0.00027733896, 0, 1.8, 0, -0.005824117, 0, 0.049999237, 0.12516987, 2.2413197, -18.191895)
+material_override = SubResource("StandardMaterial3D_arkcl")
+
+[node name="MuroRaro" parent="." index="2" unique_id=577805778]
+material_override = SubResource("StandardMaterial3D_w5122")
+
+[node name="Fuente" parent="." index="3" unique_id=94903264]
+material_override = SubResource("StandardMaterial3D_w3qe3")
+
+[node name="MurosPatioPiso" parent="." index="4" unique_id=280139189]
+material_override = SubResource("StandardMaterial3D_cp3oh")
+
+[node name="Cube" parent="." index="5" unique_id=1899482002]
+material_override = SubResource("StandardMaterial3D_y8tnb")
+
+[node name="PisoPatio" parent="." index="6" unique_id=777821988]
+material_override = SubResource("StandardMaterial3D_mxhqi")
+
+[node name="PlacaFuente" parent="." index="7" unique_id=452935556]
+transform = Transform3D(-0.06644951, 4.984339, -0.0061536217, 2.971165e-07, 0.006154172, 4.984783, 4.984345, 0.06644944, -8.2335035e-05, -0.0045101047, -0.74962306, -25.148626)
+material_override = SubResource("StandardMaterial3D_yh4mx")
+
+[node name="Macetas" parent="." index="8" unique_id=881887024]
+material_override = SubResource("StandardMaterial3D_qs75l")
+
+[node name="OnjetoFuente" parent="." index="9" unique_id=1694092786]
+material_override = SubResource("StandardMaterial3D_8rl4m")
+
+[node name="Ventana" parent="." index="10" unique_id=1897597957]
+material_override = SubResource("StandardMaterial3D_li3vd")
+
+[node name="Castillo" parent="." index="11" unique_id=550709708]
+material_override = SubResource("StandardMaterial3D_8odg3")
+
+[node name="Pasto" parent="." index="12" unique_id=1600244467]
+material_override = SubResource("StandardMaterial3D_xcwd4")
+
+[node name="Marco" parent="." index="13" unique_id=1431606522]
+transform = Transform3D(2.0620975, 0, 0, 0, 0.20613907, 0, 0, 0, 1.0413469, 0.2620427, 4.2422123, -17.216621)
+material_override = SubResource("StandardMaterial3D_xphce")
+
+[node name="Marco2" type="MeshInstance3D" parent="." index="14" unique_id=2064683237]
+transform = Transform3D(-2.06, 0, -1.5703563e-07, 0, 0.205, 0, 3.1105134e-07, 0, -1.04, 0.1430768, 4.242, -17.206388)
+material_override = SubResource("StandardMaterial3D_xphce")
+mesh = SubResource("ArrayMesh_n88l7")
+skeleton = NodePath("")
+
+[node name="Cube2" type="MeshInstance3D" parent="." index="15" unique_id=2123000178]
+transform = Transform3D(-0.9999999, 0, -1.5099577e-07, 0, 0.47677654, 0, 1.5099577e-07, 0, -0.9999999, 10.372835, 0.51819897, -34.166527)
+material_override = SubResource("StandardMaterial3D_y8tnb")
+mesh = SubResource("ArrayMesh_rjd01")
+skeleton = NodePath("")
+
+[node name="Pasto2" type="MeshInstance3D" parent="." index="16" unique_id=1478071458]
+transform = Transform3D(2.968774, 0, 0, 0, 1, 0, 0, 0, 9.147647, 6.214401, 0.012794261, -27.745817)
+material_override = SubResource("StandardMaterial3D_xcwd4")
+mesh = SubResource("ArrayMesh_qnblj")
+skeleton = NodePath("")
