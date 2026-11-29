@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://cl4m1wwe5u30j"]
-
-[ext_resource type="PackedScene" uid="uid://b4jbaqr7hredv" path="res://assets/castilo_Mario.glb" id="1_gyn27"]
-
-[node name="castilo_Mario" unique_id=1539989112 instance=ExtResource("1_gyn27")]

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c03kexrwfqwmy"]
+
+[ext_resource type="PackedScene" uid="uid://c2awymlx8cu0b" path="res://assets/acuariojuan/castilo_Mario.glb" id="1_5k3ke"]
+[ext_resource type="Texture2D" uid="uid://b1whsd0qa5ytr" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Normal_1001.png" id="2_0k771"]
+[ext_resource type="Texture2D" uid="uid://bfum4qmxjlbec" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Mixed_AO_1001.png" id="3_14cgb"]
+[ext_resource type="Texture2D" uid="uid://dqnxasaj00q66" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Base_color_1004.png" id="4_873w4"]
+[ext_resource type="Texture2D" uid="uid://bdy4nom3gfx5t" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Mixed_AO_1004.png" id="5_iikk8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bvlul"]
+albedo_texture = ExtResource("2_0k771")
+metallic = 1.0
+metallic_texture = ExtResource("3_14cgb")
+roughness_texture = ExtResource("3_14cgb")
+ao_enabled = true
+ao_texture = ExtResource("3_14cgb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ri7ba"]
+albedo_texture = ExtResource("4_873w4")
+metallic = 1.0
+metallic_texture = ExtResource("5_iikk8")
+roughness_texture = ExtResource("5_iikk8")
+ao_enabled = true
+ao_texture = ExtResource("3_14cgb")
+
+[node name="castilo_Mario" unique_id=1815759296 instance=ExtResource("1_5k3ke")]
+
+[node name="Habitacion_acuario" parent="." index="0" unique_id=321346623]
+material_overlay = SubResource("StandardMaterial3D_bvlul")
+
+[node name="exterior_acuario" parent="." index="1" unique_id=514381452]
+material_overlay = SubResource("StandardMaterial3D_ri7ba")
