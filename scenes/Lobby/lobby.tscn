@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://deufwf663uiri"]
+
+[ext_resource type="PackedScene" uid="uid://dmpy42utske0o" path="res://assets/LobbyDante&Marco/LobbyDante&Marco.glb" id="1_nsnfc"]
+[ext_resource type="Texture2D" uid="uid://bbsnw3il88b08" path="res://assets/LobbyDante&Marco/TexturasLobbyDante&Marco/LobbyDante&Marco_BaseColor.png" id="2_u1c5s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1irgo"]
+albedo_texture = ExtResource("2_u1c5s")
+
+[node name="Lobby" type="Node3D" unique_id=1825909619]
+
+[node name="LobbyDante&Marco" parent="." unique_id=1970829715 instance=ExtResource("1_nsnfc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048247293, 0, 2.599881)
+
+[node name="Paredes-Techo" parent="LobbyDante&Marco" index="0" unique_id=1489593169]
+material_override = SubResource("StandardMaterial3D_1irgo")
+
+[editable path="LobbyDante&Marco"]
