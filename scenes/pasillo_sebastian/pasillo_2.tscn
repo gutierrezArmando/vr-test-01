@@ -1,0 +1,114 @@
+[gd_scene load_steps=6 format=3 uid="uid://bd1f7gdauurev"]
+
+[ext_resource type="PackedScene" uid="uid://dlck5ajqmhmkp" path="res://assets/pasillosebastian/pasillo2.glb" id="1_s8f0e"]
+[ext_resource type="Texture2D" uid="uid://covjlhgok5pwv" path="res://assets/pasillosebastian/PasilloTexturas/DefaultMaterial_baseColor.png" id="2_hhic1"]
+[ext_resource type="Texture2D" uid="uid://disq6h3nrgxm7" path="res://assets/pasillosebastian/PasilloTexturas/DefaultMaterial_occlusionRoughnessMetallic.png" id="3_uka80"]
+[ext_resource type="Texture2D" uid="uid://bpeqfb3ftu4xe" path="res://assets/pasillosebastian/PasilloTexturas/DefaultMaterial_normal.png" id="4_a4lxe"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1one6"]
+albedo_texture = ExtResource("2_hhic1")
+metallic = 1.0
+metallic_texture = ExtResource("3_uka80")
+roughness_texture = ExtResource("3_uka80")
+normal_enabled = true
+normal_texture = ExtResource("4_a4lxe")
+ao_enabled = true
+ao_texture = ExtResource("3_uka80")
+
+[node name="pasillo2" instance=ExtResource("1_s8f0e")]
+
+[node name="Dintel_derecha" parent="." index="0"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="cuadro_fondo" parent="." index="1"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Piso_Central_Largo" parent="." index="2"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Central_Izquierda" parent="." index="3"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Piso_Interseccion" parent="." index="4"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Cierre_T_Izquierdo" parent="." index="5"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Cierre_T_Derecho" parent="." index="6"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Escalera_Izquierda_ARRAY" parent="." index="7"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Escalera_Derecha_ARRAY" parent="." index="8"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Escalera_Izquierdo_Frontal" parent="." index="9"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Escalera_Izquierdo_Trasera" parent="." index="10"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Escalera_Derecho_Frontal" parent="." index="11"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Escalera_Derecho_Trasera" parent="." index="12"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Piso_Inferior_Izquierdo" parent="." index="13"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Inferior_Izquierdo_Frontal" parent="." index="14"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Inferior_Izquierdo_Trasera" parent="." index="15"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Piso_Inferior_Derecho" parent="." index="16"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Inferior_Derecho_Frontal" parent="." index="17"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Inferior_Derecho_Trasera" parent="." index="18"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Marco_Izquierda_A" parent="." index="19"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Marco_Izquierda_B" parent="." index="20"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Dintel_Izquierda" parent="." index="21"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Marco_Derecha_A" parent="." index="22"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Marco_Derecha_B" parent="." index="23"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Entrada_Central_Izquierdo" parent="." index="24"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Entrada_Central_Derecho" parent="." index="25"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Entrada_Central_Dintel" parent="." index="26"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Central_Derecha_Completa" parent="." index="27"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Fondo_Izquierda" parent="." index="28"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Pared_Fondo_Derecha" parent="." index="29"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Techo_escaleras" parent="." index="30"]
+material_override = SubResource("StandardMaterial3D_1one6")
+
+[node name="Techo_pasillocentral" parent="." index="31"]
+material_override = SubResource("StandardMaterial3D_1one6")
