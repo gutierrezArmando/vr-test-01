@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://1mcooj407mpu"]
+
+[ext_resource type="PackedScene" uid="uid://bu7qdmj8xmf8" path="res://assets/sotanoDiego/Mariosotano111.glb" id="1_4adbp"]
+[ext_resource type="Texture2D" uid="uid://b88aa0q6nrgo3" path="res://assets/sotanoDiego/texturasSotano/atlas_sotano_baseColor.png" id="2_iqc26"]
+[ext_resource type="Texture2D" uid="uid://bm1ds0ylujqfh" path="res://assets/sotanoDiego/texturasSotano/atlas_sotano_normal.png" id="3_m40nk"]
+[ext_resource type="Texture2D" uid="uid://cqdthcmyqatts" path="res://assets/sotanoDiego/texturasSotano/atlas_sotano_occlusionRoughnessMetallic.png" id="4_05av7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i6rnt"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3uk8p"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mfqhe"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w2ljs"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wylmn"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3qr7o"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t5uo8"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c43bx"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sv156"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bs0w4"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4swrg"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w5irs"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bul5x"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o7j2c"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ourio"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flobx"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6gj1i"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w5j72"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gvfxt"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ekfo"]
+albedo_texture = ExtResource("2_iqc26")
+metallic = 1.0
+metallic_texture = ExtResource("3_m40nk")
+roughness_texture = ExtResource("4_05av7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ippen"]
+
+[node name="Mariosotano111" unique_id=1267197663 instance=ExtResource("1_4adbp")]
+
+[node name="Pieza" parent="." index="0" unique_id=1813361734]
+material_override = SubResource("StandardMaterial3D_i6rnt")
+
+[node name="Pasamanos_Der" parent="." index="1" unique_id=1906041936]
+material_override = SubResource("StandardMaterial3D_3uk8p")
+
+[node name="Piso_y_Paredes" parent="." index="2" unique_id=448748728]
+material_override = SubResource("StandardMaterial3D_mfqhe")
+
+[node name="Pieza_001" parent="." index="3" unique_id=1449349275]
+material_override = SubResource("StandardMaterial3D_w2ljs")
+
+[node name="Pieza_003" parent="." index="5" unique_id=1390746604]
+material_override = SubResource("StandardMaterial3D_wylmn")
+
+[node name="Pieza_004" parent="." index="6" unique_id=676584592]
+material_override = SubResource("StandardMaterial3D_3qr7o")
+
+[node name="Pieza_005" parent="." index="7" unique_id=897155834]
+material_override = SubResource("StandardMaterial3D_t5uo8")
+
+[node name="Columna_Puerta" parent="." index="8" unique_id=2125672738]
+material_override = SubResource("StandardMaterial3D_c43bx")
+
+[node name="Columna_Esquina" parent="." index="9" unique_id=1100025323]
+material_override = SubResource("StandardMaterial3D_sv156")
+
+[node name="Pocito" parent="." index="10" unique_id=524426940]
+material_override = SubResource("StandardMaterial3D_bs0w4")
+
+[node name="Pieza_024" parent="." index="11" unique_id=2024465982]
+material_override = SubResource("StandardMaterial3D_4swrg")
+
+[node name="Pieza_025" parent="." index="12" unique_id=1587608604]
+material_override = SubResource("StandardMaterial3D_w5irs")
+
+[node name="Pieza_061" parent="." index="14" unique_id=372142366]
+material_override = SubResource("StandardMaterial3D_bul5x")
+
+[node name="Pieza_070" parent="." index="15" unique_id=1953029898]
+material_override = SubResource("StandardMaterial3D_o7j2c")
+
+[node name="Pieza_071" parent="." index="16" unique_id=1926365998]
+material_override = SubResource("StandardMaterial3D_ourio")
+
+[node name="Pasamanos_Der_001" parent="." index="17" unique_id=308977956]
+material_override = SubResource("StandardMaterial3D_flobx")
+
+[node name="Pieza_075" parent="." index="18" unique_id=1536743837]
+material_override = SubResource("StandardMaterial3D_6gj1i")
+
+[node name="Pieza_109" parent="." index="19" unique_id=236428759]
+material_override = SubResource("StandardMaterial3D_w5j72")
+
+[node name="nuevo_barandal" parent="." index="20" unique_id=1219715451]
+material_override = SubResource("StandardMaterial3D_gvfxt")
+
+[node name="Pasamanos_Der_002" parent="." index="21" unique_id=2090401167]
+material_override = SubResource("StandardMaterial3D_1ekfo")
+
+[node name="puerta" parent="." index="22" unique_id=1298550570]
+material_override = SubResource("StandardMaterial3D_ippen")
