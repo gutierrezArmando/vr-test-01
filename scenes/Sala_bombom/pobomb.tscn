@@ -1,0 +1,60 @@
+[gd_scene load_steps=6 format=3 uid="uid://ctgfbxtvs6kke"]
+
+[ext_resource type="PackedScene" uid="uid://bcypxqd83akqb" path="res://assets/salabombomSebastian/Pobomb.glb" id="1_arejy"]
+[ext_resource type="Texture2D" uid="uid://bjn0ay2bo0kdf" path="res://assets/salabombomSebastian/salatexturas/Material.001_baseColor.png" id="2_ek2it"]
+[ext_resource type="Texture2D" uid="uid://cig4ald8nohta" path="res://assets/salabombomSebastian/salatexturas/Material.001_occlusionRoughnessMetallic.png" id="3_vnnjw"]
+[ext_resource type="Texture2D" uid="uid://buqsvhsqbj7tf" path="res://assets/salabombomSebastian/salatexturas/Material.001_normal.png" id="4_xvsm8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hkjrr"]
+albedo_texture = ExtResource("2_ek2it")
+metallic = 1.0
+metallic_texture = ExtResource("3_vnnjw")
+roughness_texture = ExtResource("3_vnnjw")
+normal_enabled = true
+normal_texture = ExtResource("4_xvsm8")
+ao_enabled = true
+ao_texture = ExtResource("3_vnnjw")
+
+[node name="Pobomb" instance=ExtResource("1_arejy")]
+
+[node name="Cuadro_BobOmb" parent="." index="0"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Cylinder" parent="." index="1"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Escalon_1" parent="." index="2"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Marco_Cuadro" parent="." index="3"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Marco_Entrada_Superior" parent="." index="4"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Pared_Fondo" parent="." index="5"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Pared_Frontal_Derecha" parent="." index="6"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Pared_Frontal_Derecha_001" parent="." index="7"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Pared_Izquierda_001" parent="." index="8"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Pared_Izquierda_002" parent="." index="9"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Piso_Habitacion" parent="." index="10"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Plane" parent="." index="11"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Plane_001" parent="." index="12"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
+
+[node name="Plataforma_002" parent="." index="13"]
+material_override = SubResource("StandardMaterial3D_hkjrr")
