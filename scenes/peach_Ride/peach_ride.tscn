@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bn08v3ipe3sli"]
+
+[ext_resource type="PackedScene" uid="uid://ckkxr3kugvhyw" path="res://assets/peachRide/PeachRide.glb" id="1_dd7ao"]
+[ext_resource type="Texture2D" uid="uid://b2lbihybv54rk" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Base_color.png" id="2_rh28u"]
+[ext_resource type="Texture2D" uid="uid://bx07yvqrokhwl" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Metallic.png" id="3_jgrsf"]
+[ext_resource type="Texture2D" uid="uid://bcyqyyf35cc5d" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Roughness.png" id="4_jtnnd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6t2k"]
+albedo_texture = ExtResource("2_rh28u")
+metallic = 1.0
+metallic_texture = ExtResource("3_jgrsf")
+roughness_texture = ExtResource("4_jtnnd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arkcl"]
+albedo_texture = ExtResource("2_rh28u")
+metallic = 1.0
+metallic_texture = ExtResource("3_jgrsf")
+roughness_texture = ExtResource("4_jtnnd")
+
+[node name="PeachRide" unique_id=1417644342 instance=ExtResource("1_dd7ao")]
+
+[node name="cuarto_principal" parent="." index="0" unique_id=53404092]
+material_override = SubResource("StandardMaterial3D_f6t2k")
+
+[node name="pasillo" parent="." index="1" unique_id=375908754]
+material_override = SubResource("StandardMaterial3D_arkcl")
+
+[node name="puerta" parent="." index="2" unique_id=1225790055]
+transform = Transform3D(-0.52499944, 0.0015520565, 5.4323627e-05, -0.00081494264, -0.9999953, -0.00269747, 2.6321683e-05, -0.002697551, 0.99999636, 0.07198435, -0.0049779415, 0.020705223)
