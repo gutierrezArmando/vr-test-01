@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dtc1edeeklrq6"]
+
+[ext_resource type="PackedScene" uid="uid://dhfpx6qmntw2m" path="res://assets/espejosaimon/Cuarto espejo.glb" id="1_j5g38"]
+[ext_resource type="Texture2D" uid="uid://rwphorqju7bd" path="res://assets/espejosaimon/texture/1002_Base_color.png" id="2_epcu8"]
+[ext_resource type="Texture2D" uid="uid://vbtrfp7yf1cp" path="res://assets/espejosaimon/texture/1002_Mixed_AO.png" id="3_gjf7j"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fj23e"]
+load_path = "res://.godot/imported/1002_Base_color.png-6e5cce49a92c6b73c392390e587adc74.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6t2k"]
+albedo_texture = ExtResource("2_epcu8")
+metallic = 1.0
+metallic_texture = ExtResource("3_gjf7j")
+roughness_texture = ExtResource("3_gjf7j")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_fj23e")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arkcl"]
+albedo_texture = ExtResource("2_epcu8")
+metallic = 1.0
+metallic_texture = ExtResource("3_gjf7j")
+roughness_texture = ExtResource("3_gjf7j")
+ao_enabled = true
+ao_texture = ExtResource("2_epcu8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w5122"]
+albedo_texture = ExtResource("2_epcu8")
+metallic = 1.0
+metallic_texture = ExtResource("3_gjf7j")
+roughness_texture = ExtResource("3_gjf7j")
+ao_enabled = true
+ao_texture = ExtResource("2_epcu8")
+
+[node name="Cuarto Espejo" unique_id=1951686307 instance=ExtResource("1_j5g38")]
+
+[node name="Plane_001" parent="." index="0" unique_id=1243434074]
+material_overlay = SubResource("StandardMaterial3D_f6t2k")
+
+[node name="Pilar_clon" parent="." index="4" unique_id=877038404]
+material_overlay = SubResource("StandardMaterial3D_arkcl")
+
+[node name="Pilar_clon_001" parent="." index="5" unique_id=425157970]
+material_overlay = SubResource("StandardMaterial3D_w5122")
