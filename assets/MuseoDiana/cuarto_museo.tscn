@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://cno7ylkx6dnte"]
+
+[ext_resource type="PackedScene" uid="uid://dmdmdbiouj5nx" path="res://assets/MuseoDiana/cuarto_museo.glb" id="1_i2r5r"]
+[ext_resource type="Texture2D" uid="uid://dmyyv634oc8lb" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_BaseColor.png" id="2_no3eb"]
+[ext_resource type="Texture2D" uid="uid://bcb5gb2fdy546" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_Height.png" id="3_qrvcq"]
+
+[sub_resource type="GDScript" id="GDScript_i2r5r"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0o5dk"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smivo"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65siv"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slo1d"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxp"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7rmm0"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0kb05"]
+albedo_texture = ExtResource("3_qrvcq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mg3j4"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1tgts"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_11on0"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52anx"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_enrkn"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oojdq"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0370u"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pogk3"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6vu0h"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_40ljo"]
+albedo_texture = ExtResource("2_no3eb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ayu4"]
+albedo_texture = ExtResource("2_no3eb")
+
+[node name="cuarto_museo" unique_id=469120845 instance=ExtResource("1_i2r5r")]
+script = SubResource("GDScript_i2r5r")
+
+[node name="paredes_cuarto" parent="." index="0" unique_id=191665646]
+surface_material_override/0 = SubResource("StandardMaterial3D_0o5dk")
+
+[node name="marco_1" parent="." index="1" unique_id=875366187]
+surface_material_override/0 = SubResource("StandardMaterial3D_smivo")
+
+[node name="marco_2" parent="." index="2" unique_id=429506083]
+surface_material_override/0 = SubResource("StandardMaterial3D_65siv")
+
+[node name="marco_3" parent="." index="3" unique_id=173033694]
+surface_material_override/0 = SubResource("StandardMaterial3D_slo1d")
+
+[node name="marco_4" parent="." index="4" unique_id=1877523401]
+surface_material_override/0 = SubResource("StandardMaterial3D_flrxp")
+
+[node name="marco_5" parent="." index="5" unique_id=379024898]
+surface_material_override/0 = SubResource("StandardMaterial3D_7rmm0")
+
+[node name="perilla" parent="." index="6" unique_id=1845900935]
+surface_material_override/0 = SubResource("StandardMaterial3D_0kb05")
+
+[node name="Puerta_Arqueada" parent="." index="7" unique_id=866074996]
+surface_material_override/0 = SubResource("StandardMaterial3D_mg3j4")
+
+[node name="Tablon" parent="." index="8" unique_id=2119910670]
+surface_material_override/0 = SubResource("StandardMaterial3D_1tgts")
+
+[node name="madera_horizontal" parent="." index="9" unique_id=1517724989]
+surface_material_override/0 = SubResource("StandardMaterial3D_11on0")
+
+[node name="soporte_madera" parent="." index="10" unique_id=2042865098]
+surface_material_override/0 = SubResource("StandardMaterial3D_52anx")
+
+[node name="Tablon_005" parent="." index="11" unique_id=1870283525]
+surface_material_override/0 = SubResource("StandardMaterial3D_enrkn")
+
+[node name="Tablon_006" parent="." index="12" unique_id=762753991]
+surface_material_override/0 = SubResource("StandardMaterial3D_oojdq")
+
+[node name="Tablon_007" parent="." index="13" unique_id=505842150]
+surface_material_override/0 = SubResource("StandardMaterial3D_0370u")
+
+[node name="madera_horizontal_001" parent="." index="14" unique_id=1988156741]
+surface_material_override/0 = SubResource("StandardMaterial3D_pogk3")
+
+[node name="madera_horizontal_002" parent="." index="15" unique_id=795816347]
+surface_material_override/0 = SubResource("StandardMaterial3D_6vu0h")
+
+[node name="soporte_madera_001" parent="." index="16" unique_id=1506646078]
+surface_material_override/0 = SubResource("StandardMaterial3D_40ljo")
+
+[node name="soporte_madera_002" parent="." index="17" unique_id=129122664]
+surface_material_override/0 = SubResource("StandardMaterial3D_4ayu4")
