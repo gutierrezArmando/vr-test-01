@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dhfpx6qmntw2m"
-path="res://.godot/imported/Cuarto espejo.glb-233817cbba45d72d1bd5cdb336192732.scn"
+path="res://.godot/imported/Cuarto Espejo.glb-bc57d5a59be32c8a6cce9195f0a6bf8d.scn"
 
 [deps]
 
-source_file="res://assets/espejosaimon/Cuarto espejo.glb"
-dest_files=["res://.godot/imported/Cuarto espejo.glb-233817cbba45d72d1bd5cdb336192732.scn"]
+source_file="res://assets/espejosaimon/Cuarto Espejo.glb"
+dest_files=["res://.godot/imported/Cuarto Espejo.glb-bc57d5a59be32c8a6cce9195f0a6bf8d.scn"]
 
 [params]
 

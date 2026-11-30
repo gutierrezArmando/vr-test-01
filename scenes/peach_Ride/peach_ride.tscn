@@ -11,19 +11,90 @@ metallic = 1.0
 metallic_texture = ExtResource("3_jgrsf")
 roughness_texture = ExtResource("4_jtnnd")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_yex4w"]
+size = Vector3(1, 210.7865, 249.66237)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ashne"]
+size = Vector3(508.06323, 509.92117, 1)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arkcl"]
 albedo_texture = ExtResource("2_rh28u")
 metallic = 1.0
 metallic_texture = ExtResource("3_jgrsf")
 roughness_texture = ExtResource("4_jtnnd")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
+size = Vector3(1.685791, 498.3263, 250.13747)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dtglo"]
+size = Vector3(212.1511, 476.29584, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wt34f"]
+size = Vector3(60.358948, 0.001, 250.70062)
+
 [node name="PeachRide" unique_id=1417644342 instance=ExtResource("1_dd7ao")]
 
-[node name="cuarto_principal" parent="." index="0" unique_id=53404092]
+[node name="cuarto_principal" parent="." index="0" unique_id=847914195]
 material_override = SubResource("StandardMaterial3D_f6t2k")
 
-[node name="pasillo" parent="." index="1" unique_id=375908754]
+[node name="StaticBody3D" type="StaticBody3D" parent="cuarto_principal" index="0" unique_id=766939957]
+
+[node name="ParedHectagono1" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="0" unique_id=1575458190]
+transform = Transform3D(0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0, 1, 180.11343, -179.82196, -125.06224)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono2" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="1" unique_id=420106558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 254.69756, 0.11273193, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono3" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="2" unique_id=1124900354]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, 179.89037, 180.26743, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono4" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="3" unique_id=479606530]
+transform = Transform3D(-4.3711385e-08, -0.9999999, 0, 0.9999999, -4.3711385e-08, 0, 0, 0, 1, -0.16660243, 254.51376, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono5" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="4" unique_id=354907583]
+transform = Transform3D(-0.7071067, -0.7071067, 0, 0.7071067, -0.7071067, 0, 0, 0, 1, -180.02815, 180.01297, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono6" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="5" unique_id=1842888241]
+transform = Transform3D(-0.9999999, 8.742277e-08, 0, -8.742277e-08, -0.9999999, 0, 0, 0, 1, -254.6683, 0.18539429, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="ParedHectagono7" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="6" unique_id=1243677252]
+transform = Transform3D(-0.70710677, 0.7071066, 0, -0.7071066, -0.70710677, 0, 0, 0, 1, -179.92418, -180.27768, -124.97605)
+shape = SubResource("BoxShape3D_yex4w")
+
+[node name="Suelo" type="CollisionShape3D" parent="cuarto_principal/StaticBody3D" index="7" unique_id=290479451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10303669, 0.64157104, 0.48593616)
+shape = SubResource("BoxShape3D_ashne")
+
+[node name="pasillo" parent="." index="1" unique_id=1925933255]
 material_override = SubResource("StandardMaterial3D_arkcl")
 
-[node name="puerta" parent="." index="2" unique_id=1225790055]
+[node name="StaticBody3D" type="StaticBody3D" parent="pasillo" index="0" unique_id=76759372]
+
+[node name="ParedDerecha" type="CollisionShape3D" parent="pasillo/StaticBody3D" index="0" unique_id=195104590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.06077, -0.30101204, -125.239815)
+shape = SubResource("BoxShape3D_u0ya7")
+
+[node name="ParedIzquierda" type="CollisionShape3D" parent="pasillo/StaticBody3D" index="1" unique_id=600711117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.12119, -1.0513544, -125.47399)
+shape = SubResource("BoxShape3D_u0ya7")
+
+[node name="Suelo" type="CollisionShape3D" parent="pasillo/StaticBody3D" index="2" unique_id=1054785725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24845898, -12.553798, 0.47787285)
+shape = SubResource("BoxShape3D_dtglo")
+
+[node name="PuertaDerecha" type="CollisionShape3D" parent="pasillo/StaticBody3D" index="3" unique_id=686822338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.44729, -248.12631, -123.8529)
+shape = SubResource("BoxShape3D_wt34f")
+
+[node name="Puerta izquierda" type="CollisionShape3D" parent="pasillo/StaticBody3D" index="4" unique_id=817106148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -74.01925, -249.89867, -125.28007)
+shape = SubResource("BoxShape3D_wt34f")
+
+[node name="puerta" parent="." index="2" unique_id=1424359660]
 transform = Transform3D(-0.52499944, 0.0015520565, 5.4323627e-05, -0.00081494264, -0.9999953, -0.00269747, 2.6321683e-05, -0.002697551, 0.99999636, 0.07198435, -0.0049779415, 0.020705223)
