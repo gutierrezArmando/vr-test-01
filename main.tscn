@@ -1,8 +1,29 @@
 [gd_scene format=3 uid="uid://cwypkg1hve5nm"]
 
+[ext_resource type="Script" uid="uid://dhk1tcljnqjes" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://d1wjdu68e8dcb" path="res://scenes/Player/Player.tscn" id="1_ig7tw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mkvl2"]
+sky_top_color = Color(0.47405267, 0.7149686, 1, 1)
+sky_horizon_color = Color(0.37063128, 0.7260083, 0.69302654, 1)
+sky_curve = 0.0549028
+
+[sub_resource type="Sky" id="Sky_yex4w"]
+sky_material = SubResource("ProceduralSkyMaterial_mkvl2")
+
+[sub_resource type="Environment" id="Environment_u0ya7"]
+background_mode = 2
+sky = SubResource("Sky_yex4w")
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_u0ya7"]
 
 [node name="Main" type="Node3D" unique_id=910904915]
+script = ExtResource("1_0xm2m")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=199753192]
+environment = SubResource("Environment_u0ya7")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1144649395]
 mesh = SubResource("PlaneMesh_u0ya7")
+
+[node name="Player" parent="." unique_id=1095981156 instance=ExtResource("1_ig7tw")]

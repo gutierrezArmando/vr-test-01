@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://d1wjdu68e8dcb"]
+
+[ext_resource type="Script" uid="uid://bwrhecjx5co0f" path="res://scenes/Player/player.gd" id="1_bvqhm"]
+[ext_resource type="PackedScene" uid="uid://hpr0v012ghsb" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_tac_glove.tscn" id="1_ky53y"]
+[ext_resource type="PackedScene" uid="uid://dup2vp8v5rpi5" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_tac_glove.tscn" id="2_bvqhm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dtglo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
+
+[node name="Player" type="XROrigin3D" unique_id=1095981156]
+script = ExtResource("1_bvqhm")
+
+[node name="left_Hand" type="XRController3D" parent="." unique_id=1082462328]
+tracker = &"left_hand"
+
+[node name="LeftHand" parent="left_Hand" unique_id=193861693 instance=ExtResource("1_ky53y")]
+
+[node name="grab_arealeft" type="Area3D" parent="left_Hand/LeftHand" unique_id=1303141717]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="left_Hand/LeftHand/grab_arealeft" unique_id=635224427]
+transform = Transform3D(0.185, 0, 0, 0, 0.185, 0, 0, 0, 0.185, 0, 0, 0)
+shape = SubResource("BoxShape3D_dtglo")
+
+[node name="right_Hand" type="XRController3D" parent="." unique_id=91569927]
+tracker = &"right_hand"
+
+[node name="RightHand" parent="right_Hand" unique_id=840486267 instance=ExtResource("2_bvqhm")]
+
+[node name="grab_arearight" type="Area3D" parent="right_Hand/RightHand" unique_id=1067438700]
+
+[node name="collision_right" type="CollisionShape3D" parent="right_Hand/RightHand/grab_arearight" unique_id=2023880456]
+transform = Transform3D(0.185, 0, 0, 0, 0.185, 0, 0, 0, 0.185, 0, 0, 0)
+shape = SubResource("BoxShape3D_u0ya7")
+
+[node name="Head" type="XRCamera3D" parent="." unique_id=1726632340]
