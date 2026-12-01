@@ -1,118 +1,190 @@
-[gd_scene format=3 uid="uid://cno7ylkx6dnte"]
+[gd_scene format=3 uid="uid://b7csqgnp76w0h"]
 
 [ext_resource type="PackedScene" uid="uid://dmdmdbiouj5nx" path="res://assets/MuseoDiana/cuarto_museo.glb" id="1_i2r5r"]
-[ext_resource type="Texture2D" uid="uid://dmyyv634oc8lb" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_BaseColor.png" id="2_no3eb"]
-[ext_resource type="Texture2D" uid="uid://bcb5gb2fdy546" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_Height.png" id="3_qrvcq"]
+[ext_resource type="Texture2D" uid="uid://dmyyv634oc8lb" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_BaseColor.png" id="2_3fosh"]
+[ext_resource type="Texture2D" uid="uid://bcb5gb2fdy546" path="res://assets/MuseoDiana/TexturasMuseo/museo_DefaultMaterial_Height.png" id="3_no3eb"]
 
 [sub_resource type="GDScript" id="GDScript_i2r5r"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0o5dk"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_05fqy"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smivo"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pksm7"]
+height = 14.909241
+radius = 9.360352
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65siv"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_no3eb"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slo1d"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_platf"]
+size = Vector3(1, 2.3858337, 2.2817078)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_flrxp"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qrvcq"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7rmm0"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_pksm7"]
+size = Vector3(1, 2.3140717, 2.2471313)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0kb05"]
-albedo_texture = ExtResource("3_qrvcq")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ktk6o"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mg3j4"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_nm5h4"]
+size = Vector3(1, 2.3095093, 2.6711426)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1tgts"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_60r6s"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_11on0"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_04nvu"]
+size = Vector3(1, 2.3953552, 2.2857666)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52anx"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8nugm"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_enrkn"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_omm7o"]
+size = Vector3(1, 2.4623413, 2.1602173)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oojdq"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6lu6f"]
+albedo_texture = ExtResource("3_no3eb")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0370u"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="SphereShape3D" id="SphereShape3D_d7dof"]
+radius = 1.1659973
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pogk3"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bm38l"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6vu0h"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="BoxShape3D" id="BoxShape3D_0r1yb"]
+size = Vector3(2.1351814, 3.138237, 0.70947266)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_40ljo"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qmwqb"]
+albedo_texture = ExtResource("2_3fosh")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ayu4"]
-albedo_texture = ExtResource("2_no3eb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x3b8a"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a2it6"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lpb4k"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nfejd"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l0hoa"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qwxm0"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fn2wk"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oqh0v"]
+albedo_texture = ExtResource("2_3fosh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cah0r"]
+albedo_texture = ExtResource("2_3fosh")
 
 [node name="cuarto_museo" unique_id=469120845 instance=ExtResource("1_i2r5r")]
 script = SubResource("GDScript_i2r5r")
 
 [node name="paredes_cuarto" parent="." index="0" unique_id=191665646]
-surface_material_override/0 = SubResource("StandardMaterial3D_0o5dk")
+surface_material_override/0 = SubResource("StandardMaterial3D_05fqy")
+
+[node name="Colision_Paredes" type="StaticBody3D" parent="paredes_cuarto" index="0" unique_id=1808615895]
+
+[node name="Forma_Paredes" type="CollisionShape3D" parent="paredes_cuarto/Colision_Paredes" index="0" unique_id=1237286170]
+transform = Transform3D(1.0000017, 0, 0, 0, 1.0000067, 1.6707927e-06, 0, -1.6707927e-06, 1.0000067, 0.16802585, -1.7008295, -0.12239277)
+shape = SubResource("CylinderShape3D_pksm7")
 
 [node name="marco_1" parent="." index="1" unique_id=875366187]
-surface_material_override/0 = SubResource("StandardMaterial3D_smivo")
+surface_material_override/0 = SubResource("StandardMaterial3D_no3eb")
+
+[node name="Colision_Marco_1" type="StaticBody3D" parent="marco_1" index="0" unique_id=731586648]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="marco_1/Colision_Marco_1" index="0" unique_id=901377835]
+transform = Transform3D(1, -1.1920929e-07, 0, 0, 0.9999996, 1.4901161e-08, 0, -5.5879354e-09, 1, -9.536743e-06, -0.06154132, 0.039200187)
+shape = SubResource("BoxShape3D_platf")
 
 [node name="marco_2" parent="." index="2" unique_id=429506083]
-surface_material_override/0 = SubResource("StandardMaterial3D_65siv")
+surface_material_override/0 = SubResource("StandardMaterial3D_qrvcq")
+
+[node name="Colision_Marco_2" type="StaticBody3D" parent="marco_2" index="0" unique_id=567210294]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="marco_2/Colision_Marco_2" index="0" unique_id=1911877827]
+transform = Transform3D(0.9999971, 5.9604645e-08, 9.536743e-07, -3.457535e-08, 0.9999998, 2.8684735e-07, 8.940697e-08, -9.313226e-10, 1, -3.8146973e-06, -0.11771393, 0.039642215)
+shape = SubResource("BoxShape3D_pksm7")
 
 [node name="marco_3" parent="." index="3" unique_id=173033694]
-surface_material_override/0 = SubResource("StandardMaterial3D_slo1d")
+surface_material_override/0 = SubResource("StandardMaterial3D_ktk6o")
+
+[node name="Colision_Marco_3" type="StaticBody3D" parent="marco_3" index="0" unique_id=118988150]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="marco_3/Colision_Marco_3" index="0" unique_id=1899933324]
+transform = Transform3D(0.999991, -3.372319e-06, -7.1525574e-07, 1.7322236e-08, 0.99998844, -1.8626451e-09, -1.2980308e-08, -3.2037497e-07, 0.99997884, 0, -0.07772541, -0.08312762)
+shape = SubResource("BoxShape3D_nm5h4")
 
 [node name="marco_4" parent="." index="4" unique_id=1877523401]
-surface_material_override/0 = SubResource("StandardMaterial3D_flrxp")
+surface_material_override/0 = SubResource("StandardMaterial3D_60r6s")
+
+[node name="Colision_Marco_4" type="StaticBody3D" parent="marco_4" index="0" unique_id=2141730630]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="marco_4/Colision_Marco_4" index="0" unique_id=2072688635]
+transform = Transform3D(1, -7.0780516e-08, 0, 8.8475645e-09, 1.0000002, -1.2805685e-07, -3.7252903e-09, -1.5133992e-08, 1, -1.5258789e-05, -0.08118868, -0.041809916)
+shape = SubResource("BoxShape3D_04nvu")
 
 [node name="marco_5" parent="." index="5" unique_id=379024898]
-surface_material_override/0 = SubResource("StandardMaterial3D_7rmm0")
+surface_material_override/0 = SubResource("StandardMaterial3D_8nugm")
+
+[node name="Colision_Marco_5" type="StaticBody3D" parent="marco_5" index="0" unique_id=178158796]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="marco_5/Colision_Marco_5" index="0" unique_id=634247238]
+transform = Transform3D(1, 1.4901161e-08, -9.536743e-07, 1.1641532e-10, 1.0000002, -1.3550743e-07, 3.7252903e-09, -4.656613e-10, 1.0000002, 0, -0.10433841, -0.01943928)
+shape = SubResource("BoxShape3D_omm7o")
 
 [node name="perilla" parent="." index="6" unique_id=1845900935]
-surface_material_override/0 = SubResource("StandardMaterial3D_0kb05")
+surface_material_override/0 = SubResource("StandardMaterial3D_6lu6f")
+
+[node name="Colision_Perilla" type="StaticBody3D" parent="perilla" index="0" unique_id=1213880477]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="perilla/Colision_Perilla" index="0" unique_id=1233554455]
+shape = SubResource("SphereShape3D_d7dof")
 
 [node name="Puerta_Arqueada" parent="." index="7" unique_id=866074996]
-surface_material_override/0 = SubResource("StandardMaterial3D_mg3j4")
+surface_material_override/0 = SubResource("StandardMaterial3D_bm38l")
+
+[node name="Colision_puertaArqueada" type="StaticBody3D" parent="Puerta_Arqueada" index="0" unique_id=1809258850]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Puerta_Arqueada/Colision_puertaArqueada" index="0" unique_id=1460107983]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1, -0.024393871, 1.5202012, 0.000385046)
+shape = SubResource("BoxShape3D_0r1yb")
 
 [node name="Tablon" parent="." index="8" unique_id=2119910670]
-surface_material_override/0 = SubResource("StandardMaterial3D_1tgts")
+surface_material_override/0 = SubResource("StandardMaterial3D_qmwqb")
 
 [node name="madera_horizontal" parent="." index="9" unique_id=1517724989]
-surface_material_override/0 = SubResource("StandardMaterial3D_11on0")
+surface_material_override/0 = SubResource("StandardMaterial3D_x3b8a")
 
 [node name="soporte_madera" parent="." index="10" unique_id=2042865098]
-surface_material_override/0 = SubResource("StandardMaterial3D_52anx")
+surface_material_override/0 = SubResource("StandardMaterial3D_a2it6")
 
 [node name="Tablon_005" parent="." index="11" unique_id=1870283525]
-surface_material_override/0 = SubResource("StandardMaterial3D_enrkn")
+surface_material_override/0 = SubResource("StandardMaterial3D_lpb4k")
 
 [node name="Tablon_006" parent="." index="12" unique_id=762753991]
-surface_material_override/0 = SubResource("StandardMaterial3D_oojdq")
+surface_material_override/0 = SubResource("StandardMaterial3D_nfejd")
 
 [node name="Tablon_007" parent="." index="13" unique_id=505842150]
-surface_material_override/0 = SubResource("StandardMaterial3D_0370u")
+surface_material_override/0 = SubResource("StandardMaterial3D_l0hoa")
 
 [node name="madera_horizontal_001" parent="." index="14" unique_id=1988156741]
-surface_material_override/0 = SubResource("StandardMaterial3D_pogk3")
+surface_material_override/0 = SubResource("StandardMaterial3D_qwxm0")
 
 [node name="madera_horizontal_002" parent="." index="15" unique_id=795816347]
-surface_material_override/0 = SubResource("StandardMaterial3D_6vu0h")
+surface_material_override/0 = SubResource("StandardMaterial3D_fn2wk")
 
 [node name="soporte_madera_001" parent="." index="16" unique_id=1506646078]
-surface_material_override/0 = SubResource("StandardMaterial3D_40ljo")
+surface_material_override/0 = SubResource("StandardMaterial3D_oqh0v")
 
 [node name="soporte_madera_002" parent="." index="17" unique_id=129122664]
-surface_material_override/0 = SubResource("StandardMaterial3D_4ayu4")
+surface_material_override/0 = SubResource("StandardMaterial3D_cah0r")
