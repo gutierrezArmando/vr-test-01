@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbsnw3il88b08"
-path="res://.godot/imported/LobbyDante&Marco_BaseColor.png-d289642ee639d3c9ef04fe3af43fdc8a.ctex"
+uid="uid://carnf0vgsumsf"
+path="res://.godot/imported/LobbyDante&Marco_Metallic.png-b915d3db4525f2fdb0eb372c383d9204.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/texturasLobby/LobbyDante&Marco_BaseColor.png"
-dest_files=["res://.godot/imported/LobbyDante&Marco_BaseColor.png-d289642ee639d3c9ef04fe3af43fdc8a.ctex"]
+source_file="res://assets/LobbyDante&Marco/TexturasLobbyDante&Marco/LobbyDante&Marco_Metallic.png"
+dest_files=["res://.godot/imported/LobbyDante&Marco_Metallic.png-b915d3db4525f2fdb0eb372c383d9204.ctex"]
 
 [params]
 
