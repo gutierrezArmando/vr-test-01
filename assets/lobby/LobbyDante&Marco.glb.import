@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dsjwi4uykd7wl"
-path="res://.godot/imported/lobby.glb-179021871b97274039f951512cddca7f.scn"
+uid="uid://dmpy42utske0o"
+path="res://.godot/imported/LobbyDante&Marco.glb-ebc9bf29838671aeeb94472deee35d28.scn"
 
 [deps]
 
-source_file="res://assets/lobby/lobby.glb"
-dest_files=["res://.godot/imported/lobby.glb-179021871b97274039f951512cddca7f.scn"]
+source_file="res://assets/LobbyDante&Marco/LobbyDante&Marco.glb"
+dest_files=["res://.godot/imported/LobbyDante&Marco.glb-ebc9bf29838671aeeb94472deee35d28.scn"]
 
 [params]
 
