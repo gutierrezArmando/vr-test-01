@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dhk1tcljnqjes" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://d1wjdu68e8dcb" path="res://scenes/Player/Player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://tqykh5rxjluu" path="res://scenes/Lobby/lobby.tscn" id="3_h2yge"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mkvl2"]
 sky_top_color = Color(0.47405267, 0.7149686, 1, 1)
@@ -27,3 +28,6 @@ environment = SubResource("Environment_u0ya7")
 mesh = SubResource("PlaneMesh_u0ya7")
 
 [node name="Player" parent="." unique_id=1095981156 instance=ExtResource("1_ig7tw")]
+
+[node name="Lobby" parent="." unique_id=1825909619 instance=ExtResource("3_h2yge")]
+transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.12085373, -5.9604645e-08, -5.738558)
