@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://k3tjtagqrdr3" path="res://scenes/puerta/puerta_cuartos.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://bn08v3ipe3sli" path="res://scenes/peach_Ride/peach_ride.tscn" id="5_7mycd"]
 [ext_resource type="Script" uid="uid://q8c0ddosj4oc" path="res://scenes/peach_Ride/peach_ride_puertas.gd" id="6_puertas"]
+[ext_resource type="PackedScene" uid="uid://bhvxgm7dtlov4" path="res://scenes/Cool_Mountain/cool_mountain.tscn" id="7_272bh"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mkvl2"]
 sky_top_color = Color(0.47405267, 0.7149686, 1, 1)
@@ -50,6 +51,8 @@ transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.12085373, 0.215828
 
 [node name="PeachRide" type="Node" parent="." unique_id=1815397644]
 script = ExtResource("6_puertas")
+puertas = Array[NodePath]([NodePath("pr_doorA"), NodePath("pr_doorB"), NodePath("../CoolMountain/cm_doorA"), NodePath("../CoolMountain/cm_doorB")])
+jugador = NodePath("../RigidBody3D/Player")
 
 [node name="pr_doorB" parent="PeachRide" unique_id=1403460421 instance=ExtResource("4_lquwl")]
 transform = Transform3D(-0.38547856, 0, 0.4062097, 0, 0.56, 0, -0.4062097, 0, -0.38547856, 8.410513, 5.415297, -12.718672)
@@ -59,3 +62,14 @@ transform = Transform3D(0.37168917, 0, -0.39858782, 0, 0.5450001, 0, 0.39858782,
 
 [node name="PeachRide" parent="PeachRide" unique_id=1417644342 instance=ExtResource("5_7mycd")]
 transform = Transform3D(-0.6883545, 0, 0.7253744, 0, 1, 0, -0.7253744, 0, -0.6883545, 10.239167, 4.412084, -14.445146)
+
+[node name="CoolMountain" type="Node" parent="." unique_id=67813931]
+
+[node name="CoolMountainGerardo" parent="CoolMountain" unique_id=1493276375 instance=ExtResource("7_272bh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.369274, -2.6199694, -26.176014)
+
+[node name="cm_doorA" parent="CoolMountain" unique_id=60310612 instance=ExtResource("4_lquwl")]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, -5.4115343, 1.1947588, -8.9265585)
+
+[node name="cm_doorB" parent="CoolMountain" unique_id=697492814 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-0.54499996, 0, -4.764541e-08, 0, 0.54499996, 0, 4.764541e-08, 0, -0.54499996, -5.427591, 1.1455655, -15.5420065)
