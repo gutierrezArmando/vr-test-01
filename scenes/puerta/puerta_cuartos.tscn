@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://k3tjtagqrdr3"]
+
+[ext_resource type="PackedScene" uid="uid://36ffdmqomwmp" path="res://assets/PuertaCuarto/PuertaCuartos.glb" id="1_v3mnb"]
+[ext_resource type="Texture2D" uid="uid://dhv6hq5kg1tcw" path="res://assets/PuertaCuarto/PuertaCuartoTexturas/PuertaCuartos_Mat1_BaseColor.png" id="2_01ymn"]
+[ext_resource type="Texture2D" uid="uid://c16yk3yyuh5i6" path="res://assets/PuertaCuarto/PuertaCuartoTexturas/PuertaCuartos_Mat1_Metallic.png" id="3_pdaq3"]
+[ext_resource type="Texture2D" uid="uid://b7oln34emufoy" path="res://assets/PuertaCuarto/PuertaCuartoTexturas/PuertaCuartos_Mat1_Roughness.png" id="4_7kbsg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8d6ww"]
+albedo_texture = ExtResource("2_01ymn")
+metallic = 1.0
+metallic_texture = ExtResource("3_pdaq3")
+roughness_texture = ExtResource("4_7kbsg")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
+size = Vector3(2.0004272, 2.001587, 1.996582)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w6ruu"]
+albedo_texture = ExtResource("2_01ymn")
+metallic = 1.0
+metallic_texture = ExtResource("3_pdaq3")
+roughness_texture = ExtResource("4_7kbsg")
+
+[node name="PuertaCuartos" unique_id=477420851 instance=ExtResource("1_v3mnb")]
+
+[node name="Puerta" parent="." index="0" unique_id=2064573913]
+material_override = SubResource("StandardMaterial3D_8d6ww")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Puerta" index="0" unique_id=368329394]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Puerta/StaticBody3D" index="0" unique_id=1048156176]
+transform = Transform3D(1.0000005, 0, 0, 0, 1, 0, 0, 0, 1, -0.00033563114, -0.0005493065, -0.0036621094)
+shape = SubResource("BoxShape3D_u0ya7")
+
+[node name="Manija_Puerta" parent="Puerta" index="1" unique_id=331897736]
+material_override = SubResource("StandardMaterial3D_w6ruu")
