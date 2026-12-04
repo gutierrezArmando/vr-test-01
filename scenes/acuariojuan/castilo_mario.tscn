@@ -14,6 +14,21 @@ roughness_texture = ExtResource("3_14cgb")
 ao_enabled = true
 ao_texture = ExtResource("3_14cgb")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_da1wa"]
+size = Vector3(2, 0.001, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3fiaa"]
+size = Vector3(0.60339355, 0.27897644, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_02j6r"]
+size = Vector3(0.001, 0.3789673, 0.90462494)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_60o10"]
+size = Vector3(0.71162415, 0.001, 0.79232025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mxoj4"]
+size = Vector3(0.90270996, 0.001, 0.55407906)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ri7ba"]
 albedo_texture = ExtResource("4_873w4")
 metallic = 1.0
@@ -26,6 +41,76 @@ ao_texture = ExtResource("3_14cgb")
 
 [node name="Habitacion_acuario" parent="." index="0" unique_id=321346623]
 material_overlay = SubResource("StandardMaterial3D_bvlul")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Habitacion_acuario" index="0" unique_id=544385124]
+
+[node name="Suelo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="0" unique_id=48754842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00039672852, 0.0058476687, 0.0053710938)
+shape = SubResource("BoxShape3D_da1wa")
+
+[node name="Pared_frontal" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="1" unique_id=945382004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0012817383, 0.14022756, -0.99130565)
+shape = SubResource("BoxShape3D_3fiaa")
+
+[node name="Pared_costadoDerecho" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="2" unique_id=1962463073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9967049, 0.079721026, -6.1035156e-05)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Pared_costadoDerecho2" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="3" unique_id=1805686920]
+transform = Transform3D(0.6604826, 0, 0.7508414, 0, 1, 0, -0.7508414, 0, 0.6604826, 0.64211696, 0.15944205, -0.6995625)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Pared_costadoDerecho3" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="4" unique_id=1928505340]
+transform = Transform3D(0.6540317, 0, -0.756478, 0, 1, 0, 0.756478, 0, 0.6540317, 0.6416096, 0.23320825, 0.71070534)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Pared_costadoIzquierdo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="5" unique_id=141075119]
+transform = Transform3D(0.6507849, 0, 0.75928384, 0, 1, 0, -0.75928384, 0, 0.6507849, -0.64669603, 0.18308683, 0.7004592)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Pared_costadoIzquierdo2" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="6" unique_id=1305135721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.99622995, 0.15944205, -0.00012207031)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Pared_costadoIzquierda3" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="7" unique_id=928605673]
+transform = Transform3D(-0.66715246, 0, 0.74492186, 0, 1, 0, -0.74492186, 0, -0.66715246, -0.667615, 0.22550157, -0.6856231)
+shape = SubResource("BoxShape3D_02j6r")
+
+[node name="Techo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="8" unique_id=1079687558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030517578, 0.4857609, -0.005004883)
+shape = SubResource("BoxShape3D_60o10")
+
+[node name="Techo_frontal" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="9" unique_id=407960102]
+transform = Transform3D(1, 0, 0, 0, 0.9465085, 0.32267913, 0, -0.32267913, 0.9465085, 0.00061035156, 0.39346787, -0.66705745)
+shape = SubResource("BoxShape3D_60o10")
+
+[node name="Techo_tracero" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="10" unique_id=1880247819]
+transform = Transform3D(-0.9999884, 0.0029211862, -0.0037863893, 0.0016231053, 0.9520731, 0.30585828, 0.0044983923, 0.30584854, -0.95206684, 0.0011912953, 0.3923855, 0.67820317)
+shape = SubResource("BoxShape3D_60o10")
+
+[node name="Techo_derecho" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="11" unique_id=1059526714]
+transform = Transform3D(0.9596244, 0.28116968, 0.007946264, -0.2812778, 0.9593941, 0.020900922, -0.0017468609, -0.02229206, 0.99974483, 0.6415057, 0.38624355, 1.0067225e-05)
+shape = SubResource("BoxShape3D_60o10")
+
+[node name="Techo_izquierdo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="12" unique_id=1872079765]
+transform = Transform3D(0.9567016, -0.29102528, -0.0048175063, 0.2910158, 0.9567065, -0.0021902248, 0.0052464255, 0.0006937027, 0.9999754, -0.65716106, 0.3831226, 0.0021988295)
+shape = SubResource("BoxShape3D_60o10")
+
+[node name="Techo_frontalDerecho" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="13" unique_id=1296630702]
+transform = Transform3D(0.7581342, 0.30614161, -0.57576865, 0, 0.8829474, 0.4694715, 0.65209836, -0.35592246, 0.66939276, 0.5081429, 0.39011297, -0.52191204)
+shape = SubResource("BoxShape3D_mxoj4")
+
+[node name="Techo_traceroDerecho" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="14" unique_id=684734654]
+transform = Transform3D(-0.75480705, 0.30794826, -0.57916653, -1.1052893e-08, 0.88294727, 0.4694715, 0.6559467, 0.35436043, -0.66645503, 0.4470763, 0.41142845, 0.5452652)
+shape = SubResource("BoxShape3D_mxoj4")
+
+[node name="Techo_traceroIzquierdo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="15" unique_id=497386829]
+transform = Transform3D(-0.7204589, -0.28702864, 0.6313083, 0.07611702, 0.8720995, 0.48337016, -0.68930525, 0.39630252, -0.6064623, -0.5329153, 0.36980173, 0.5622006)
+shape = SubResource("BoxShape3D_mxoj4")
+
+[node name="Techo_frontalIzquierdo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="16" unique_id=1406115764]
+transform = Transform3D(-0.7694425, -0.16464323, -0.617124, 0.07502692, 0.9362165, -0.34331736, 0.63428754, -0.31046653, -0.7080125, -0.4738841, 0.4056397, -0.5257384)
+shape = SubResource("BoxShape3D_mxoj4")
 
 [node name="exterior_acuario" parent="." index="1" unique_id=514381452]
 material_overlay = SubResource("StandardMaterial3D_ri7ba")
