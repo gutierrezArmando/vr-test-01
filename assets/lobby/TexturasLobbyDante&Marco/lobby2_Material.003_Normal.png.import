@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cu7laaskik0o7"
-path="res://.godot/imported/lobby2_Material.003_Normal.png-4b2ff17d0053f48a106649b2319992ad.ctex"
+path="res://.godot/imported/lobby2_Material.003_Normal.png-c80c94c45eba94cc028ca7f20bdf5e40.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/LobbyDante&Marco/TexturasLobbyDante&Marco/lobby2_Material.003_Normal.png"
-dest_files=["res://.godot/imported/lobby2_Material.003_Normal.png-4b2ff17d0053f48a106649b2319992ad.ctex"]
+source_file="res://assets/lobby/TexturasLobbyDante&Marco/lobby2_Material.003_Normal.png"
+dest_files=["res://.godot/imported/lobby2_Material.003_Normal.png-c80c94c45eba94cc028ca7f20bdf5e40.ctex"]
 
 [params]
 
