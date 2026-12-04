@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxc42w7e6808"
-path.s3tc="res://.godot/imported/lobby2_Material.004_BaseColor.png-b9fae69a5c08d0a86a8ee0bda0b0f8f9.s3tc.ctex"
+path.s3tc="res://.godot/imported/lobby2_Material.004_BaseColor.png-3a343f32cf82ef452efb23d7fb325674.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/LobbyDante&Marco/TexturasLobbyDante&Marco/lobby2_Material.004_BaseColor.png"
-dest_files=["res://.godot/imported/lobby2_Material.004_BaseColor.png-b9fae69a5c08d0a86a8ee0bda0b0f8f9.s3tc.ctex"]
+source_file="res://assets/lobby/TexturasLobbyDante&Marco/lobby2_Material.004_BaseColor.png"
+dest_files=["res://.godot/imported/lobby2_Material.004_BaseColor.png-3a343f32cf82ef452efb23d7fb325674.s3tc.ctex"]
 
 [params]
 

@@ -1,3 +1,4 @@
+class_name Jugador
 extends XROrigin3D
 
 
@@ -28,6 +29,14 @@ extends XROrigin3D
 
 var puede_girar_paso: bool = true
 var velocidad_vertical: float = 0.0
+
+# --- Fade (pantalla en negro) ---
+var _fade_malla: MeshInstance3D
+var _fade_material: StandardMaterial3D
+var _fade_tween: Tween
+
+func _ready() -> void:
+	crear_fade()
 
 func _physics_process(delta: float) -> void:
 	if activo:
@@ -108,3 +117,68 @@ func rotar_alrededor_de_cabeza(angulo_rad: float) -> void:
 	var antes := head.global_position
 	rotate_y(angulo_rad)
 	global_position += antes - head.global_position
+
+
+# ---------------------------------------------------------------------------
+#  FADE Y TELETRANSPORTE (usados por las puertas)
+# ---------------------------------------------------------------------------
+
+# Esfera negra invertida pegada a la camara. En VR no sirve un ColorRect (UI 2D),
+# por eso el fade es un objeto 3D que rodea la cabeza.
+func crear_fade() -> void:
+	var esfera := SphereMesh.new()
+	esfera.radius = 0.4
+	esfera.height = 0.8
+	esfera.radial_segments = 16
+	esfera.rings = 8
+
+	_fade_material = StandardMaterial3D.new()
+	_fade_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	_fade_material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	_fade_material.cull_mode = BaseMaterial3D.CULL_FRONT   # se ve el interior de la esfera
+	_fade_material.no_depth_test = true                    # se dibuja sobre todo
+	_fade_material.render_priority = 127
+	_fade_material.albedo_color = Color(0.0, 0.0, 0.0, 0.0)
+	esfera.material = _fade_material
+
+	_fade_malla = MeshInstance3D.new()
+	_fade_malla.name = "Fade"
+	_fade_malla.mesh = esfera
+	_fade_malla.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_fade_malla.visible = false
+	head.add_child(_fade_malla)
+
+# alfa_destino: 1.0 = pantalla negra (fade out), 0.0 = pantalla normal (fade in).
+# Se puede usar con await:  await jugador.fundido(1.0, 0.3)
+func fundido(alfa_destino: float, duracion: float) -> void:
+	if _fade_material == null:
+		return
+	if _fade_tween and _fade_tween.is_valid():
+		_fade_tween.kill()
+	_fade_malla.visible = true
+	_fade_tween = create_tween()
+	_fade_tween.tween_property(_fade_material, "albedo_color:a", alfa_destino, duracion)
+	await _fade_tween.finished
+	if alfa_destino <= 0.0:
+		_fade_malla.visible = false
+
+# Coloca al jugador con la CABEZA sobre `punto_en_el_piso` (X,Z) y los PIES a su altura (Y).
+# `giro_y` (radianes) gira al jugador alrededor de su cabeza; con 0.0 se conserva
+# exactamente el angulo al que estaba mirando la camara.
+func teletransportar(punto_en_el_piso: Vector3, giro_y: float = 0.0) -> void:
+	if not is_zero_approx(giro_y):
+		rotar_alrededor_de_cabeza(giro_y)
+
+	# La cabeza (no el origen) es la que debe quedar en el destino: asi tambien
+	# funciona si el jugador esta desplazado dentro de su espacio de juego fisico.
+	var desplazamiento := Vector3(
+		punto_en_el_piso.x - head.global_position.x,
+		0.0,
+		punto_en_el_piso.z - head.global_position.z)
+	global_position += desplazamiento
+	global_position.y = punto_en_el_piso.y
+
+	# Limpia la fisica para que el cuerpo no "arrastre" la posicion vieja
+	velocidad_vertical = 0.0
+	cuerpo.velocity = Vector3.ZERO
+	cuerpo.global_position = Vector3(head.global_position.x, global_position.y, head.global_position.z)
