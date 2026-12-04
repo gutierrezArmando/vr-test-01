@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cig4ald8nohta"
+uid="uid://dvthe6yn53u1i"
 path.s3tc="res://.godot/imported/Material.001_occlusionRoughnessMetallic.png-4bf6ab1651fa51a7d06619c62a991df5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
@@ -26,8 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=8
+roughness/src_normal="res://assets/salabombomSebastian/salatexturas/Material.001_normal.png"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
