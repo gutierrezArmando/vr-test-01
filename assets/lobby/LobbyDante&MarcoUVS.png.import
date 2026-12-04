@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cd7bafo7136eg"
-path="res://.godot/imported/LobbyDante&Marco_Roughness.png-9240dcbbd2f0e3b4bf04c396f20cfdb4.ctex"
+uid="uid://cykcy45idr8if"
+path="res://.godot/imported/LobbyDante&MarcoUVS.png-306e6100f04001fb091c7bae1dd9c40d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/TexturasLobbyDante&Marco/LobbyDante&Marco_Roughness.png"
-dest_files=["res://.godot/imported/LobbyDante&Marco_Roughness.png-9240dcbbd2f0e3b4bf04c396f20cfdb4.ctex"]
+source_file="res://assets/LobbyDante&Marco/LobbyDante&MarcoUVS.png"
+dest_files=["res://.godot/imported/LobbyDante&MarcoUVS.png-306e6100f04001fb091c7bae1dd9c40d.ctex"]
 
 [params]
 
