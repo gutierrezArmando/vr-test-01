@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cykdglx5yvk13"
-path="res://.godot/imported/LobbyDante&Marco_Cuadricula_UV.png.png-b17cbfc98e2527b8de188b2f12b18f4f.ctex"
+uid="uid://cu375jgxiaigi"
+path="res://.godot/imported/lobby2_Material.004_Roughness.png-8f5cbd59a0775679ebc1dbbd412a299e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/lobby/TexturasLobbyDante&Marco/LobbyDante&Marco_Cuadricula_UV.png.png"
-dest_files=["res://.godot/imported/LobbyDante&Marco_Cuadricula_UV.png.png-b17cbfc98e2527b8de188b2f12b18f4f.ctex"]
+source_file="res://assets/LobbyDante&Marco/TexturasLobbyDante&Marco/lobby2_Material.004_Roughness.png"
+dest_files=["res://.godot/imported/lobby2_Material.004_Roughness.png-8f5cbd59a0775679ebc1dbbd412a299e.ctex"]
 
 [params]
 
