@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://bfuv3mvkyyva3" path="res://assets/MonedaDiana/Moneda_mario.glb" id="1_k7ceu"]
 [ext_resource type="Texture2D" uid="uid://dguikeliic5e3" path="res://assets/MonedaDiana/TexturasMoneda/Moneda_mario_Oro brillante.003_BaseColor.png" id="2_kmn2i"]
 
+[ext_resource type="Script" path="res://scenes/MonedaDiana/moneda.gd" id="3_moneda"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0fxox"]
 albedo_texture = ExtResource("2_kmn2i")
 
@@ -10,6 +12,7 @@ albedo_texture = ExtResource("2_kmn2i")
 
 [node name="StaticBody3D" type="StaticBody3D" unique_id=1668902445]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4058773, -1.0194738, 0)
+script = ExtResource("3_moneda")
 
 [node name="Moneda_mario" parent="." unique_id=1964629999 instance=ExtResource("1_k7ceu")]
 

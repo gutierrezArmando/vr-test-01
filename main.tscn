@@ -23,6 +23,8 @@
 [ext_resource type="PackedScene" uid="uid://c03kexrwfqwmy" path="res://scenes/acuariojuan/castilo_mario.tscn" id="21_getpj"]
 [ext_resource type="PackedScene" uid="uid://b7csqgnp76w0h" path="res://scenes/Museo_Diana/cuarto_museo.tscn" id="22_ryguw"]
 [ext_resource type="PackedScene" uid="uid://be4qicpv8ewss" path="res://scenes/MonedaDiana/Moneda.tscn" id="23_d13ii"]
+[ext_resource type="Script" path="res://scripts/spawner.gd" id="24_spawner"]
+[ext_resource type="Script" path="res://scripts/musica.gd" id="25_musica"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_u0ya7"]
 
@@ -276,3 +278,11 @@ transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, -2.0517771, 2.671
 
 [node name="Moneda3" parent="Monedas" unique_id=1683491115 instance=ExtResource("23_d13ii")]
 transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, 1.7880641, 2.6710913, -5.345084)
+
+[node name="Spawner" type="Node3D" parent="." unique_id=1850002001]
+script = ExtResource("24_spawner")
+
+[node name="Musica" type="AudioStreamPlayer" parent="." unique_id=1850002002]
+volume_db = -6.0
+autoplay = true
+script = ExtResource("25_musica")
