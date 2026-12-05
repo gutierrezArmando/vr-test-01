@@ -13,7 +13,7 @@ size = Vector3(14.365791, 0.24414063, 18.78754)
 size = Vector3(24.34787, 0.9530182, 91.02344)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tg2c1"]
-size = Vector3(2.6964111, 1.7177734, 2.6986694)
+size = Vector3(2.6964111, 1.7177734, 2.6452332)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_li6jo"]
 size = Vector3(0.2631836, 2.2196045, 6.4521484)
@@ -108,12 +108,18 @@ size = Vector3(3.8200989, 4.6450806, 0.3380127)
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
 size = Vector3(1.4716797, 0.001, 6.000309)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_dtglo"]
+size = Vector3(2.5621643, 0.001, 2.5337524)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wt34f"]
+size = Vector3(1, 1, 1.3212891)
+
 [node name="Lobby" type="Node3D" unique_id=1825909619]
 
 [node name="Lobby" parent="." unique_id=1970829715 instance=ExtResource("1_5gu6x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048247293, 0, 13.105538)
 
-[node name="Paredes-Techo_001" parent="Lobby" index="0" unique_id=466935745]
+[node name="Paredes-Techo_001" parent="Lobby" index="0" unique_id=1998719025]
 material_override = SubResource("StandardMaterial3D_q60fs")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Lobby/Paredes-Techo_001" index="0" unique_id=952056049]
@@ -150,18 +156,13 @@ shape = SubResource("BoxShape3D_2gkdj")
 debug_color = Color(0, 0, 1, 1)
 
 [node name="PisoBob-omb2" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=700764345]
-transform = Transform3D(0.7146062, 0, -0.6995269, 0, 1, 0, 0.69952685, 0, 0.7146063, -8.317079, 0.938, -3.4166257)
+transform = Transform3D(0.7146082, 0, -0.6995289, 0, 1.0000039, 0, 0.6995288, 0, 0.71460825, -8.375597, 0.92141694, -3.397535)
 shape = SubResource("BoxShape3D_tg2c1")
 debug_color = Color(0, 0, 1, 1)
 
 [node name="ParedBob-omb" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=682367571]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.552489, 0.60980225, -7.4885035)
 shape = SubResource("BoxShape3D_li6jo")
-debug_color = Color(0, 0, 1, 1)
-
-[node name="EscalerasBob-omb" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=1925199056]
-transform = Transform3D(-0.7146355, 0.49462104, -0.4946211, 0, 0.7071097, 0.70710963, 0.6994969, 0.5053257, -0.5053257, -7.12675, 0.079, -2.1681128)
-shape = SubResource("BoxShape3D_pwd52")
 debug_color = Color(0, 0, 1, 1)
 
 [node name="EscalerasPrincipales" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=361095790]
@@ -437,5 +438,13 @@ debug_color = Color(0, 0, 1, 1)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=1956283739]
 transform = Transform3D(1, 0, 0, 0, 0.7071282, -0.70712715, 0, 0.70711166, 0.70710874, -0.04150395, 2.1272194, -4.947003)
 shape = SubResource("BoxShape3D_u0ya7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=2131866064]
+transform = Transform3D(0.6781914, 0.5196843, 0.51967055, 0, 0.7072186, -0.7071943, -0.73492503, 0.47957745, 0.47956467, -6.762187, 0.8866455, -1.7818832)
+shape = SubResource("BoxShape3D_dtglo")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Lobby/Paredes-Techo_001/StaticBody3D" unique_id=1744324088]
+transform = Transform3D(0.76428604, 0, 0.6448845, 0, 1.0000118, 0, -0.6448843, 0, 0.7642821, -6.3715014, 0, -2.6064386)
+shape = SubResource("BoxShape3D_wt34f")
 
 [editable path="Lobby"]
