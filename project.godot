@@ -21,8 +21,8 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
+XRToolsUserSettings="*uid://bqgb8i74tm0t"
 
 [display]
 

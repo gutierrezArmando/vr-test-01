@@ -495,7 +495,7 @@ _data = {
 
 [node name="castilo_Mario" unique_id=1815759296 instance=ExtResource("1_5k3ke")]
 
-[node name="Habitacion_acuario" parent="." index="0" unique_id=1089869610]
+[node name="Habitacion_acuario" parent="." index="0" unique_id=1904121570]
 material_overlay = SubResource("StandardMaterial3D_bvlul")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Habitacion_acuario" index="0" unique_id=544385124]
@@ -568,7 +568,7 @@ shape = SubResource("BoxShape3D_mxoj4")
 transform = Transform3D(-0.7694425, -0.16464323, -0.617124, 0.07502692, 0.9362165, -0.34331736, 0.63428754, -0.31046653, -0.7080125, -0.4738841, 0.4056397, -0.5257384)
 shape = SubResource("BoxShape3D_mxoj4")
 
-[node name="exterior_acuario" parent="." index="1" unique_id=1337233339]
+[node name="exterior_acuario" parent="." index="1" unique_id=2073564886]
 material_overlay = SubResource("StandardMaterial3D_ri7ba")
 
 [node name="pez_1" parent="exterior_acuario" index="0" unique_id=652556276 instance=ExtResource("6_873w4")]
@@ -578,7 +578,7 @@ transform = Transform3D(0.49697822, 0, 0, 0, 0.49697796, 0, 0, 0, 0.49697822, 1.
 transform = Transform3D(-0.496978, 0, -7.504159e-08, 0, 0.4969779, 0, 7.504159e-08, 0, -0.496978, 0.45921707, 0, 0)
 
 [node name="pez_3" parent="exterior_acuario" index="2" unique_id=2070351756 instance=ExtResource("8_gftrh")]
-transform = Transform3D(0.3583609, 0, 0.34433308, 0, 0.49697784, 0, -0.34433308, 0, 0.3583609, -0.8586254, 0.4427216, -3.928631)
+transform = Transform3D(0.35836092, 0, 0.3443331, 0, 0.49697784, 0, -0.3443331, 0, 0.35836092, -0.8586254, 0.4427216, -3.928631)
 
 [node name="pez_4" parent="exterior_acuario" index="3" unique_id=1811332490 instance=ExtResource("6_873w4")]
 transform = Transform3D(0.4960858, 0, 0.02976524, 0, 0.49697796, 0, -0.02976524, 0, 0.4960858, -22.769657, 0.22062135, 3.7052777)
@@ -588,6 +588,7 @@ transform = Transform3D(0.29810527, 0, -0.39764348, 0, 0.49697772, 0, 0.39764348
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="exterior_acuario" index="5" unique_id=794076266]
 libraries/ = SubResource("AnimationLibrary_3r1oh")
+autoplay = &"RESET"
 
 [node name="pez_6" parent="exterior_acuario" index="6" unique_id=1694369825 instance=ExtResource("8_gftrh")]
 transform = Transform3D(-0.24698773, 0, 0.0002391753, 0, 0.24698697, 0, -0.0002391753, 0, -0.24698773, 0.37870407, 0.6627444, -0.6681125)
