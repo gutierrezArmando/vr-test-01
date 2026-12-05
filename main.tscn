@@ -20,6 +20,7 @@
 [ext_resource type="Script" uid="uid://b4tkplvh7fq40" path="res://addons/sky_3d/src/SkyDome.gd" id="18_a6jrf"]
 [ext_resource type="Script" uid="uid://cjmkcj8hwm7ts" path="res://addons/sky_3d/src/TimeOfDay.gd" id="19_xuqvo"]
 [ext_resource type="PackedScene" uid="uid://1mcooj407mpu" path="res://scenes/sotano_Diego/mario_sotano_111.tscn" id="20_82xsv"]
+[ext_resource type="PackedScene" uid="uid://c03kexrwfqwmy" path="res://scenes/acuariojuan/castilo_mario.tscn" id="21_getpj"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_u0ya7"]
 
@@ -80,8 +81,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.025429832, 0.025429832)
-shader_parameter/cirrus_position2 = Vector2(0.025429832, 0.025429832)
+shader_parameter/cirrus_position1 = Vector2(0.39168003, 0.39168003)
+shader_parameter/cirrus_position2 = Vector2(0.39168003, 0.39168003)
 shader_parameter/cirrus_texture = ExtResource("11_82xsv")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 1.195
@@ -91,7 +92,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(5.126471, 5.126471)
+shader_parameter/cumulus_position = Vector2(1.9580628, 1.9580628)
 shader_parameter/cumulus_texture = ExtResource("12_getpj")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -134,11 +135,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08459473, 0)
 shape = SubResource("CapsuleShape3D_u0ya7")
 
 [node name="Lobby" parent="." unique_id=1825909619 instance=ExtResource("3_h2yge")]
-transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.12085373, 0.215828, -5.738558)
+transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.110132046, 0.2256667, -5.7365856)
 
 [node name="PeachRide" type="Node" parent="." unique_id=1815397644]
 script = ExtResource("6_puertas")
-puertas = Array[NodePath]([NodePath("pr_doorA"), NodePath("pr_doorB"), NodePath("../CoolMountain/cm_doorA"), NodePath("../CoolMountain/cm_doorB"), NodePath("../boBomb/bb_doorA"), NodePath("../boBomb/bb_doorB"), NodePath("../PatioTrasero/pt_doorA"), NodePath("../PatioTrasero/pt_doorB"), NodePath("../Sotano/s_doorA"), NodePath("../Sotano/s_doorB")])
+puertas = Array[NodePath]([NodePath("pr_doorA"), NodePath("pr_doorB"), NodePath("../CoolMountain/cm_doorA"), NodePath("../CoolMountain/cm_doorB"), NodePath("../boBomb/bb_doorA"), NodePath("../boBomb/bb_doorB"), NodePath("../PatioTrasero/pt_doorA"), NodePath("../PatioTrasero/pt_doorB"), NodePath("../Sotano/s_doorA"), NodePath("../Sotano/s_doorB"), NodePath("../Acuario/a_doorA"), NodePath("../Acuario/a_doorB")])
 jugador = NodePath("../RigidBody3D/Player")
 
 [node name="pr_doorB" parent="PeachRide" unique_id=1403460421 instance=ExtResource("4_lquwl")]
@@ -237,3 +238,14 @@ transform = Transform3D(-0.3581377, 0, -0.41080698, 0, 0.5449999, 0, 0.41080698,
 
 [node name="Mariosotano111" parent="Sotano" unique_id=1267197663 instance=ExtResource("20_82xsv")]
 transform = Transform3D(0.6655269, 0, 0.74637395, 0, 1, 0, -0.74637395, 0, 0.6655269, -2.614418, -11.1432705, -13.0689945)
+
+[node name="Acuario" type="Node" parent="." unique_id=2755868]
+
+[node name="castilo_Mario" parent="Acuario" unique_id=1815759296 instance=ExtResource("21_getpj")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 27.298058, -0.9240265, -6.9010987)
+
+[node name="a_doorA" parent="Acuario" unique_id=1706091575 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-2.5352605e-08, 0, -0.58, 0, 0.58, 0, 0.58, 0, -2.5352605e-08, 8.92369, 2.8932405, -6.8718085)
+
+[node name="a_doorB" parent="Acuario" unique_id=1297604062 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-2.2292808e-08, 0, 0.51, 0, 0.51, 0, -0.51, 0, -2.2292808e-08, 17.332996, -0.006233573, -6.9107137)

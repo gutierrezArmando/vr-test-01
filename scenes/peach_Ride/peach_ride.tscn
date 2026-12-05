@@ -3,13 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://ckkxr3kugvhyw" path="res://assets/peachRide/PeachRide.glb" id="1_dd7ao"]
 [ext_resource type="Texture2D" uid="uid://b2lbihybv54rk" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Base_color.png" id="2_rh28u"]
 [ext_resource type="Texture2D" uid="uid://bx07yvqrokhwl" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Metallic.png" id="3_jgrsf"]
-[ext_resource type="Texture2D" uid="uid://bcyqyyf35cc5d" path="res://assets/peachRide/peachrideTexturas/DefaultMaterial_Roughness.png" id="4_jtnnd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6t2k"]
 albedo_texture = ExtResource("2_rh28u")
 metallic = 1.0
 metallic_texture = ExtResource("3_jgrsf")
-roughness_texture = ExtResource("4_jtnnd")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yex4w"]
 size = Vector3(1, 210.7865, 249.66237)
@@ -21,7 +19,6 @@ size = Vector3(508.06323, 509.92117, 1)
 albedo_texture = ExtResource("2_rh28u")
 metallic = 1.0
 metallic_texture = ExtResource("3_jgrsf")
-roughness_texture = ExtResource("4_jtnnd")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
 size = Vector3(1.685791, 498.3263, 250.13747)
@@ -34,7 +31,7 @@ size = Vector3(60.358948, 0.001, 250.70062)
 
 [node name="PeachRide" unique_id=1417644342 instance=ExtResource("1_dd7ao")]
 
-[node name="cuarto_principal" parent="." index="0" unique_id=847914195]
+[node name="cuarto_principal" parent="." index="0" unique_id=1594686080]
 material_override = SubResource("StandardMaterial3D_f6t2k")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="cuarto_principal" index="0" unique_id=766939957]
@@ -71,7 +68,7 @@ shape = SubResource("BoxShape3D_yex4w")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10303669, 0.64157104, 0.48593616)
 shape = SubResource("BoxShape3D_ashne")
 
-[node name="pasillo" parent="." index="1" unique_id=1925933255]
+[node name="pasillo" parent="." index="1" unique_id=137568816]
 material_override = SubResource("StandardMaterial3D_arkcl")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="pasillo" index="0" unique_id=76759372]
@@ -96,5 +93,5 @@ shape = SubResource("BoxShape3D_wt34f")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -74.01925, -249.89867, -125.28007)
 shape = SubResource("BoxShape3D_wt34f")
 
-[node name="puerta" parent="." index="2" unique_id=1424359660]
+[node name="puerta" parent="." index="2" unique_id=580990799]
 transform = Transform3D(-0.52499944, 0.0015520565, 5.4323627e-05, -0.00081494264, -0.9999953, -0.00269747, 2.6321683e-05, -0.002697551, 0.99999636, 0.07198435, -0.0049779415, 0.020705223)
