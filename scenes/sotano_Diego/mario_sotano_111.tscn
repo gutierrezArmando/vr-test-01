@@ -193,9 +193,14 @@ roughness_texture = ExtResource("4_05av7")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ippen"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dtglo"]
+albedo_color = Color(0.0139939375, 5.4147094e-08, 0.18615204, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_u0ya7"]
+
 [node name="Mariosotano111" unique_id=1267197663 instance=ExtResource("1_4adbp")]
 
-[node name="Pieza" parent="." index="0" unique_id=885162395]
+[node name="Pieza" parent="." index="0" unique_id=803061846]
 material_override = SubResource("StandardMaterial3D_i6rnt")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza" index="0" unique_id=472564250]
@@ -204,7 +209,7 @@ material_override = SubResource("StandardMaterial3D_i6rnt")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10469818, -0.008361816, 0.12424469)
 shape = SubResource("BoxShape3D_wa725")
 
-[node name="Pasamanos_Der" parent="." index="1" unique_id=1731301864]
+[node name="Pasamanos_Der" parent="." index="1" unique_id=974226269]
 material_override = SubResource("StandardMaterial3D_3uk8p")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pasamanos_Der" index="0" unique_id=2029493270]
@@ -241,7 +246,7 @@ shape = SubResource("BoxShape3D_0lkcg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.035972, 0.024914265, -0.097170234)
 shape = SubResource("BoxShape3D_0lkcg")
 
-[node name="Piso_y_Paredes" parent="." index="2" unique_id=1648643276]
+[node name="Piso_y_Paredes" parent="." index="2" unique_id=1008527012]
 material_override = SubResource("StandardMaterial3D_mfqhe")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Piso_y_Paredes" index="0" unique_id=1767749008]
@@ -278,7 +283,7 @@ shape = SubResource("BoxShape3D_ormvj")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1628, 3.9702225, -0.026641846)
 shape = SubResource("BoxShape3D_ormvj")
 
-[node name="Pieza_001" parent="." index="3" unique_id=979501823]
+[node name="Pieza_001" parent="." index="3" unique_id=2057529418]
 material_override = SubResource("StandardMaterial3D_w2ljs")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_001" index="0" unique_id=1583262434]
@@ -287,7 +292,7 @@ material_override = SubResource("StandardMaterial3D_w2ljs")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0072021484, 0.6353762, -0.10058594)
 shape = SubResource("BoxShape3D_u3asj")
 
-[node name="Pieza_003" parent="." index="5" unique_id=1980552887]
+[node name="Pieza_003" parent="." index="5" unique_id=1954956653]
 material_override = SubResource("StandardMaterial3D_wylmn")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_003" index="0" unique_id=630752389]
@@ -296,7 +301,7 @@ material_override = SubResource("StandardMaterial3D_wylmn")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029388428, 0.2592163, 0.21801734)
 shape = SubResource("BoxShape3D_1lhdv")
 
-[node name="Pieza_004" parent="." index="6" unique_id=1292370194]
+[node name="Pieza_004" parent="." index="6" unique_id=1157522082]
 material_override = SubResource("StandardMaterial3D_3qr7o")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_004" index="0" unique_id=178192383]
@@ -305,7 +310,7 @@ material_override = SubResource("StandardMaterial3D_3qr7o")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2310791, 0.2623291, -0.834717)
 shape = SubResource("BoxShape3D_408ee")
 
-[node name="Pieza_005" parent="." index="7" unique_id=1788844284]
+[node name="Pieza_005" parent="." index="7" unique_id=626858130]
 material_override = SubResource("StandardMaterial3D_t5uo8")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_005" index="0" unique_id=523273699]
@@ -314,7 +319,7 @@ material_override = SubResource("StandardMaterial3D_t5uo8")
 transform = Transform3D(1, 0, 0, 0, 0.96480316, -0.26297313, 0, 0.26297313, 0.96480316, 0.004507065, -0.20438433, 1.5159168)
 shape = SubResource("BoxShape3D_qc8c7")
 
-[node name="Columna_Puerta" parent="." index="8" unique_id=861853225]
+[node name="Columna_Puerta" parent="." index="8" unique_id=696548106]
 material_override = SubResource("StandardMaterial3D_c43bx")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Columna_Puerta" index="0" unique_id=710383975]
@@ -327,7 +332,7 @@ shape = SubResource("BoxShape3D_fn2p4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7786388, 3.7686768, 7.655439)
 shape = SubResource("BoxShape3D_fn2p4")
 
-[node name="Columna_Esquina" parent="." index="9" unique_id=1613023046]
+[node name="Columna_Esquina" parent="." index="9" unique_id=682331027]
 material_override = SubResource("StandardMaterial3D_sv156")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Columna_Esquina" index="0" unique_id=398685774]
@@ -348,7 +353,7 @@ shape = SubResource("BoxShape3D_imbs7")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9188976, 3.9577026, -7.8523073)
 shape = SubResource("BoxShape3D_imbs7")
 
-[node name="Pocito" parent="." index="10" unique_id=558071700]
+[node name="Pocito" parent="." index="10" unique_id=1520860123]
 material_override = SubResource("StandardMaterial3D_bs0w4")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pocito" index="0" unique_id=342606284]
@@ -357,13 +362,13 @@ material_override = SubResource("StandardMaterial3D_bs0w4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4338379, 0)
 shape = SubResource("CylinderShape3D_u3asj")
 
-[node name="Pieza_024" parent="." index="11" unique_id=1682566095]
+[node name="Pieza_024" parent="." index="11" unique_id=782061704]
 material_override = SubResource("StandardMaterial3D_4swrg")
 
-[node name="Pieza_025" parent="." index="12" unique_id=2132587721]
+[node name="Pieza_025" parent="." index="12" unique_id=760983251]
 material_override = SubResource("StandardMaterial3D_w5irs")
 
-[node name="Pieza_061" parent="." index="14" unique_id=1500690292]
+[node name="Pieza_061" parent="." index="14" unique_id=358844955]
 material_override = SubResource("StandardMaterial3D_bul5x")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_061" index="0" unique_id=1704386759]
@@ -372,7 +377,7 @@ material_override = SubResource("StandardMaterial3D_bul5x")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2006836, 0.27349854, -0.7920838)
 shape = SubResource("BoxShape3D_at4o2")
 
-[node name="Pieza_070" parent="." index="15" unique_id=2108572154]
+[node name="Pieza_070" parent="." index="15" unique_id=420838476]
 material_override = SubResource("StandardMaterial3D_o7j2c")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_070" index="0" unique_id=1641197620]
@@ -385,7 +390,7 @@ shape = SubResource("BoxShape3D_tx7pc")
 transform = Transform3D(-0.9857034, -0.16848938, -8.742277e-08, -0.16848937, 0.98570347, 0, 8.6172925e-08, 1.4729809e-08, -0.99999994, 1.4623134, 0.10350484, -0.014343262)
 shape = SubResource("BoxShape3D_tx7pc")
 
-[node name="Pieza_071" parent="." index="16" unique_id=685446250]
+[node name="Pieza_071" parent="." index="16" unique_id=2137446377]
 material_override = SubResource("StandardMaterial3D_ourio")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Pieza_071" index="0" unique_id=247530708]
@@ -398,16 +403,16 @@ shape = SubResource("BoxShape3D_dsm0q")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.05618906, 0.2772751, 0.0752306)
 shape = SubResource("BoxShape3D_dsm0q")
 
-[node name="Pasamanos_Der_001" parent="." index="17" unique_id=1631146811]
+[node name="Pasamanos_Der_001" parent="." index="17" unique_id=885818195]
 material_override = SubResource("StandardMaterial3D_flobx")
 
-[node name="Pieza_075" parent="." index="18" unique_id=1625923996]
+[node name="Pieza_075" parent="." index="18" unique_id=117827668]
 material_override = SubResource("StandardMaterial3D_6gj1i")
 
-[node name="Pieza_109" parent="." index="19" unique_id=1901842735]
+[node name="Pieza_109" parent="." index="19" unique_id=815004110]
 material_override = SubResource("StandardMaterial3D_w5j72")
 
-[node name="nuevo_barandal" parent="." index="20" unique_id=907044361]
+[node name="nuevo_barandal" parent="." index="20" unique_id=1414487934]
 material_override = SubResource("StandardMaterial3D_gvfxt")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="nuevo_barandal" index="0" unique_id=98541155]
@@ -424,8 +429,13 @@ shape = SubResource("BoxShape3D_x5rmi")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8706512, -0.06889343, 7.9467983)
 shape = SubResource("BoxShape3D_x5rmi")
 
-[node name="Pasamanos_Der_002" parent="." index="21" unique_id=1353900047]
+[node name="Pasamanos_Der_002" parent="." index="21" unique_id=1185454027]
 material_override = SubResource("StandardMaterial3D_1ekfo")
 
-[node name="puerta" parent="." index="22" unique_id=1021338649]
+[node name="puerta" parent="." index="22" unique_id=1765094866]
 material_override = SubResource("StandardMaterial3D_ippen")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="23" unique_id=524865676]
+transform = Transform3D(8.459685, -0.0012081335, 0, -0.005210512, -1.9615021, 0, 0, 0, 8.817683, 0, 7.846573, 0)
+material_override = SubResource("StandardMaterial3D_dtglo")
+mesh = SubResource("PlaneMesh_u0ya7")
