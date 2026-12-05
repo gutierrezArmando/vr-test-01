@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/Espada/espada.gd" id="1_espada"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_hoja"]
+albedo_color = Color(0.85, 0.88, 0.95, 1)
+metallic = 0.9
+roughness = 0.2
+emission_enabled = true
+emission = Color(0.4, 0.5, 0.7, 1)
+emission_energy_multiplier = 0.15
+
+[sub_resource type="StandardMaterial3D" id="Mat_oro"]
+albedo_color = Color(1, 0.8, 0.2, 1)
+metallic = 0.8
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="Mat_mango"]
+albedo_color = Color(0.35, 0.18, 0.08, 1)
+roughness = 0.8
+
+[sub_resource type="BoxMesh" id="Malla_hoja"]
+material = SubResource("Mat_hoja")
+size = Vector3(0.05, 0.012, 0.8)
+
+[sub_resource type="PrismMesh" id="Malla_punta"]
+material = SubResource("Mat_hoja")
+size = Vector3(0.05, 0.09, 0.012)
+
+[sub_resource type="BoxMesh" id="Malla_guarda"]
+material = SubResource("Mat_oro")
+size = Vector3(0.22, 0.03, 0.035)
+
+[sub_resource type="CylinderMesh" id="Malla_mango"]
+material = SubResource("Mat_mango")
+top_radius = 0.016
+bottom_radius = 0.018
+height = 0.14
+radial_segments = 12
+rings = 1
+
+[sub_resource type="SphereMesh" id="Malla_pomo"]
+material = SubResource("Mat_oro")
+radius = 0.025
+height = 0.05
+
+[sub_resource type="BoxShape3D" id="Forma_golpe"]
+size = Vector3(0.16, 0.12, 0.95)
+
+[node name="Espada" type="Node3D"]
+script = ExtResource("1_espada")
+
+[node name="Pivote" type="Node3D" parent="."]
+
+[node name="Hoja" type="MeshInstance3D" parent="Pivote"]
+mesh = SubResource("Malla_hoja")
+position = Vector3(0, 0, -0.46)
+
+[node name="Punta" type="MeshInstance3D" parent="Pivote"]
+mesh = SubResource("Malla_punta")
+position = Vector3(0, 0, -0.905)
+rotation_degrees = Vector3(-90, 0, 0)
+
+[node name="Guarda" type="MeshInstance3D" parent="Pivote"]
+mesh = SubResource("Malla_guarda")
+position = Vector3(0, 0, -0.055)
+
+[node name="Mango" type="MeshInstance3D" parent="Pivote"]
+mesh = SubResource("Malla_mango")
+position = Vector3(0, 0, 0.02)
+rotation_degrees = Vector3(90, 0, 0)
+
+[node name="Pomo" type="MeshInstance3D" parent="Pivote"]
+mesh = SubResource("Malla_pomo")
+position = Vector3(0, 0, 0.09)
+
+[node name="PuntaFilo" type="Marker3D" parent="Pivote"]
+position = Vector3(0, 0, -0.95)
+
+[node name="ZonaGolpe" type="Area3D" parent="Pivote"]
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pivote/ZonaGolpe"]
+position = Vector3(0, 0, -0.5)
+shape = SubResource("Forma_golpe")

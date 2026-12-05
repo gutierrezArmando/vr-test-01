@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bwrhecjx5co0f" path="res://scenes/Player/player.gd" id="1_bvqhm"]
 [ext_resource type="PackedScene" uid="uid://hpr0v012ghsb" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_tac_glove.tscn" id="1_ky53y"]
-[ext_resource type="PackedScene" uid="uid://dup2vp8v5rpi5" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_tac_glove.tscn" id="2_bvqhm"]
+[ext_resource type="PackedScene" path="res://scenes/Espada/Espada.tscn" id="2_espada"]
+[ext_resource type="PackedScene" path="res://scenes/HUD/HUD.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://scenes/Pantalla/PantallaInicio.tscn" id="4_pantalla"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dtglo"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_u0ya7"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cuerpo"]
 resource_local_to_scene = true
@@ -30,15 +30,13 @@ shape = SubResource("BoxShape3D_dtglo")
 [node name="right_Hand" type="XRController3D" parent="." unique_id=91569927]
 tracker = &"right_hand"
 
-[node name="RightHand" parent="right_Hand" unique_id=840486267 instance=ExtResource("2_bvqhm")]
-
-[node name="grab_arearight" type="Area3D" parent="right_Hand/RightHand" unique_id=1067438700]
-
-[node name="collision_right" type="CollisionShape3D" parent="right_Hand/RightHand/grab_arearight" unique_id=2023880456]
-transform = Transform3D(0.185, 0, 0, 0, 0.185, 0, 0, 0, 0.185, 0, 0, 0)
-shape = SubResource("BoxShape3D_u0ya7")
+[node name="Espada" parent="right_Hand" unique_id=1850001001 instance=ExtResource("2_espada")]
 
 [node name="Head" type="XRCamera3D" parent="." unique_id=1726632340]
+
+[node name="HUD" parent="Head" unique_id=1850001002 instance=ExtResource("3_hud")]
+
+[node name="PantallaInicio" parent="Head" unique_id=1850001003 instance=ExtResource("4_pantalla")]
 
 [node name="Cuerpo" type="CharacterBody3D" parent="." unique_id=765414955]
 collision_layer = 2

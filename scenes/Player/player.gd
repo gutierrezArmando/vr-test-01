@@ -37,6 +37,14 @@ var _fade_tween: Tween
 
 func _ready() -> void:
 	crear_fade()
+	# Registro en el juego (HUD, enemigos, monedas y el boton A lo usan)
+	add_to_group("jugador")
+	Juego.registrar_jugador(self, head, left_hand, right_hand)
+	Juego.estado_cambiado.connect(_on_estado_juego)
+	activo = Juego.estado == Juego.Estado.JUGANDO   # en la pantalla START no te mueves
+
+func _on_estado_juego(estado: int) -> void:
+	activo = estado == Juego.Estado.JUGANDO
 
 func _physics_process(delta: float) -> void:
 	if activo:
@@ -182,3 +190,6 @@ func teletransportar(punto_en_el_piso: Vector3, giro_y: float = 0.0) -> void:
 	velocidad_vertical = 0.0
 	cuerpo.velocity = Vector3.ZERO
 	cuerpo.global_position = Vector3(head.global_position.x, global_position.y, head.global_position.z)
+
+	# Avisa a los enemigos (los de la sala anterior desaparecen)
+	Juego.jugador_teletransportado.emit()

@@ -19,6 +19,12 @@
 [ext_resource type="Script" uid="uid://deo0gxkmk2ahd" path="res://addons/sky_3d/src/Sky3D.gd" id="17_lswn8"]
 [ext_resource type="Script" uid="uid://b4tkplvh7fq40" path="res://addons/sky_3d/src/SkyDome.gd" id="18_a6jrf"]
 [ext_resource type="Script" uid="uid://cjmkcj8hwm7ts" path="res://addons/sky_3d/src/TimeOfDay.gd" id="19_xuqvo"]
+[ext_resource type="PackedScene" uid="uid://1mcooj407mpu" path="res://scenes/sotano_Diego/mario_sotano_111.tscn" id="20_82xsv"]
+[ext_resource type="PackedScene" uid="uid://c03kexrwfqwmy" path="res://scenes/acuariojuan/castilo_mario.tscn" id="21_getpj"]
+[ext_resource type="PackedScene" uid="uid://b7csqgnp76w0h" path="res://scenes/Museo_Diana/cuarto_museo.tscn" id="22_ryguw"]
+[ext_resource type="PackedScene" uid="uid://be4qicpv8ewss" path="res://scenes/MonedaDiana/Moneda.tscn" id="23_d13ii"]
+[ext_resource type="Script" path="res://scripts/spawner.gd" id="24_spawner"]
+[ext_resource type="Script" path="res://scripts/musica.gd" id="25_musica"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_u0ya7"]
 
@@ -79,8 +85,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.14585416, 0.14585416)
-shader_parameter/cirrus_position2 = Vector2(0.14585416, 0.14585416)
+shader_parameter/cirrus_position1 = Vector2(0.5374122, 0.5374122)
+shader_parameter/cirrus_position2 = Vector2(0.5374122, 0.5374122)
 shader_parameter/cirrus_texture = ExtResource("11_82xsv")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 1.195
@@ -90,7 +96,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(0.7292441, 0.7292441)
+shader_parameter/cumulus_position = Vector2(2.686887, 2.686887)
 shader_parameter/cumulus_texture = ExtResource("12_getpj")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -133,11 +139,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08459473, 0)
 shape = SubResource("CapsuleShape3D_u0ya7")
 
 [node name="Lobby" parent="." unique_id=1825909619 instance=ExtResource("3_h2yge")]
-transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.12085373, 0.215828, -5.738558)
+transform = Transform3D(0.91, 0, 0, 0, 0.91, 0, 0, 0, 0.91, 0.110132046, 0.2256667, -5.7365856)
 
 [node name="PeachRide" type="Node" parent="." unique_id=1815397644]
 script = ExtResource("6_puertas")
-puertas = Array[NodePath]([NodePath("pr_doorA"), NodePath("pr_doorB"), NodePath("../CoolMountain/cm_doorA"), NodePath("../CoolMountain/cm_doorB"), NodePath("../boBomb/bb_doorA"), NodePath("../boBomb/bb_doorB")])
+puertas = Array[NodePath]([NodePath("pr_doorA"), NodePath("pr_doorB"), NodePath("../CoolMountain/cm_doorA"), NodePath("../CoolMountain/cm_doorB"), NodePath("../boBomb/bb_doorA"), NodePath("../boBomb/bb_doorB"), NodePath("../PatioTrasero/pt_doorA"), NodePath("../PatioTrasero/pt_doorB"), NodePath("../Sotano/s_doorA"), NodePath("../Sotano/s_doorB"), NodePath("../Acuario/a_doorA"), NodePath("../Acuario/a_doorB"), NodePath("../Museo/m_doorA"), NodePath("../Museo/m_doorB")])
 jugador = NodePath("../RigidBody3D/Player")
 
 [node name="pr_doorB" parent="PeachRide" unique_id=1403460421 instance=ExtResource("4_lquwl")]
@@ -225,3 +231,58 @@ script = ExtResource("19_xuqvo")
 editor_time_enabled = false
 dome_path = NodePath("../SkyDome")
 current_time = 10.0
+
+[node name="Sotano" type="Node" parent="." unique_id=1911272135]
+
+[node name="s_doorA" parent="Sotano" unique_id=788458981 instance=ExtResource("4_lquwl")]
+transform = Transform3D(0.35991588, 0, 0.40924993, 0, 0.5449999, 0, -0.40924993, 0, 0.35991588, 3.3944387, 1.198349, -7.71425)
+
+[node name="s_doorB" parent="Sotano" unique_id=961385345 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-0.3581377, 0, -0.41080698, 0, 0.5449999, 0, 0.41080698, 0, -0.3581377, 3.3944387, -10.155887, -7.71425)
+
+[node name="Mariosotano111" parent="Sotano" unique_id=1267197663 instance=ExtResource("20_82xsv")]
+transform = Transform3D(0.6655269, 0, 0.74637395, 0, 1, 0, -0.74637395, 0, 0.6655269, -2.614418, -11.1432705, -13.0689945)
+
+[node name="Acuario" type="Node" parent="." unique_id=2755868]
+
+[node name="castilo_Mario" parent="Acuario" unique_id=1815759296 instance=ExtResource("21_getpj")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 27.298058, -0.9240265, -6.9010987)
+
+[node name="a_doorA" parent="Acuario" unique_id=1706091575 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-2.5352605e-08, 0, -0.58, 0, 0.58, 0, 0.58, 0, -2.5352605e-08, 8.92369, 2.8932405, -6.8718085)
+
+[node name="a_doorB" parent="Acuario" unique_id=1297604062 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-2.2292808e-08, 0, 0.51, 0, 0.51, 0, -0.51, 0, -2.2292808e-08, 17.332996, -0.006233573, -6.9107137)
+
+[node name="Museo" type="Node" parent="." unique_id=588192835]
+
+[node name="m_doorA" parent="Museo" unique_id=23509805 instance=ExtResource("4_lquwl")]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, 5.575464, 1.1926767, -8.87885)
+
+[node name="m_doorB" parent="Museo" unique_id=283758486 instance=ExtResource("4_lquwl")]
+transform = Transform3D(-0.54, 0, -4.72083e-08, 0, 0.54, 0, 4.72083e-08, 0, -0.54, 5.575464, -14.94491, -8.87885)
+
+[node name="cuarto_museo" parent="Museo" unique_id=469120845 instance=ExtResource("22_ryguw")]
+transform = Transform3D(-0.04486531, 0, 0.99899304, 0, 1, 0, -0.99899304, 0, -0.04486531, 5.445069, -16.467838, -9.716978)
+
+[node name="Monedas" type="Node" parent="." unique_id=1117410301]
+
+[node name="Moneda1" parent="Monedas" unique_id=1668902445 instance=ExtResource("23_d13ii")]
+transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, 1.0904207, 2.6710913, -5.345084)
+
+[node name="Moneda2" parent="Monedas" unique_id=985386545 instance=ExtResource("23_d13ii")]
+transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, -1.2610614, 2.6710913, -5.345084)
+
+[node name="Moneda4" parent="Monedas" unique_id=667097805 instance=ExtResource("23_d13ii")]
+transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, -2.0517771, 2.6710913, -5.345084)
+
+[node name="Moneda3" parent="Monedas" unique_id=1683491115 instance=ExtResource("23_d13ii")]
+transform = Transform3D(0.475, 0, 0, 0, 0.475, 0, 0, 0, 0.475, 1.7880641, 2.6710913, -5.345084)
+
+[node name="Spawner" type="Node3D" parent="." unique_id=1850002001]
+script = ExtResource("24_spawner")
+
+[node name="Musica" type="AudioStreamPlayer" parent="." unique_id=1850002002]
+volume_db = -6.0
+autoplay = true
+script = ExtResource("25_musica")
