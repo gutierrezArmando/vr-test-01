@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://be4qicpv8ewss"]
 
-[ext_resource type="PackedScene" uid="uid://doyjyrqjgps08" path="res://assets/Moneda_mario.glb" id="1_k7ceu"]
-[ext_resource type="Texture2D" uid="uid://hn6a2gd8do7v" path="res://assets/Moneda_mario/TexturasMoneda/Moneda_mario_Oro brillante.003_BaseColor.png" id="2_kmn2i"]
+[ext_resource type="PackedScene" uid="uid://bfuv3mvkyyva3" path="res://assets/MonedaDiana/Moneda_mario.glb" id="1_k7ceu"]
+[ext_resource type="Texture2D" uid="uid://dguikeliic5e3" path="res://assets/MonedaDiana/TexturasMoneda/Moneda_mario_Oro brillante.003_BaseColor.png" id="2_kmn2i"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0fxox"]
 albedo_texture = ExtResource("2_kmn2i")
@@ -9,10 +9,11 @@ albedo_texture = ExtResource("2_kmn2i")
 [sub_resource type="SphereShape3D" id="SphereShape3D_pksm7"]
 
 [node name="StaticBody3D" type="StaticBody3D" unique_id=1668902445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4058773, -1.0194738, 0)
 
 [node name="Moneda_mario" parent="." unique_id=1964629999 instance=ExtResource("1_k7ceu")]
 
-[node name="Moneda_Dorada_001" parent="Moneda_mario" index="0" unique_id=687328877]
+[node name="Moneda_Dorada_001" parent="Moneda_mario" index="0" unique_id=1987107343]
 surface_material_override/0 = SubResource("StandardMaterial3D_0fxox")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1009099561]
