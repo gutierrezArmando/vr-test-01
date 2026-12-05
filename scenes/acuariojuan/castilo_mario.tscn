@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://c03kexrwfqwmy"]
 
-[ext_resource type="PackedScene" uid="uid://c2awymlx8cu0b" path="res://assets/acuariojuan/castilo_Mario.glb" id="1_5k3ke"]
-[ext_resource type="Texture2D" uid="uid://b1whsd0qa5ytr" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Normal_1001.png" id="2_0k771"]
-[ext_resource type="Texture2D" uid="uid://bfum4qmxjlbec" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Mixed_AO_1001.png" id="3_14cgb"]
-[ext_resource type="Texture2D" uid="uid://dqnxasaj00q66" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Base_color_1004.png" id="4_873w4"]
-[ext_resource type="Texture2D" uid="uid://bdy4nom3gfx5t" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Mixed_AO_1004.png" id="5_iikk8"]
+[ext_resource type="PackedScene" uid="uid://b2w2ix8u30w33" path="res://assets/acuariojuan/castilo_Mario.glb" id="1_5k3ke"]
+[ext_resource type="Texture2D" uid="uid://u5nnbykf1thq" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Normal_1001.png" id="2_0k771"]
+[ext_resource type="Texture2D" uid="uid://dlgjt1sp6fweg" path="res://assets/acuariojuan/Texturas/DefaultMaterial_Mixed_AO_1001.png" id="3_14cgb"]
+[ext_resource type="PackedScene" uid="uid://cn58eovqyb2sx" path="res://assets/peces/pez_1.glb" id="6_873w4"]
+[ext_resource type="PackedScene" uid="uid://ekyybwmrm5kd" path="res://assets/peces/pez_2.glb" id="7_iikk8"]
+[ext_resource type="PackedScene" uid="uid://bwc06dkn0vu1k" path="res://assets/peces/pez_3.glb" id="8_gftrh"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bvlul"]
 albedo_texture = ExtResource("2_0k771")
@@ -30,16 +31,471 @@ size = Vector3(0.71162415, 0.001, 0.79232025)
 size = Vector3(0.90270996, 0.001, 0.55407906)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ri7ba"]
-albedo_texture = ExtResource("4_873w4")
 metallic = 1.0
-metallic_texture = ExtResource("5_iikk8")
-roughness_texture = ExtResource("5_iikk8")
 ao_enabled = true
 ao_texture = ExtResource("3_14cgb")
 
+[sub_resource type="Animation" id="Animation_da88u"]
+resource_name = "Pez_1"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pez_1")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array()
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pez_1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1.0453777, 0.910424, 4.235029), Vector3(1.0453777, 0.910424, -0.59473825), Vector3(0.6319866, 0.17612243, 4.0724607)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("pez_1:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(5, 6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 2.966175, 0)]
+}
+tracks/3/type = "position_3d"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("pez_2")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array()
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("pez_2:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.0009999999, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.45921707, 0, 0), Vector3(0.45921612, 0, 4.120818), Vector3(1.1020012, 0.78934157, 0.29807842)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("pez_2:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(5, 6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0, 0.053258903, 0)]
+}
+tracks/6/type = "position_3d"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("pez_3")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array()
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("pez_3:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.8586254, 0.4427216, -3.928631), Vector3(-4.9827256, 0.44272125, -6.5018654), Vector3(-0.8586273, -0.53771436, -3.928631)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("pez_3:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(5, 6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.96999794, 0), Vector3(0, -2.6568623, 0)]
+}
+tracks/9/type = "position_3d"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("pez_4")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = PackedFloat32Array()
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("pez_4:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-22.769657, 0.22062135, 3.7052777), Vector3(-22.76966, -0.47753942, -0.80810666), Vector3(-22.769657, 0.22062135, 3.7052777)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("pez_4:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(5, 6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, -0.22095068, 0), Vector3(0, 3.050965, 0)]
+}
+tracks/12/type = "position_3d"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("pez_5")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = PackedFloat32Array()
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("pez_5:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-19.86868, 0.78934157, -3.9024527), Vector3(-16.366716, -0.23312646, -6.3189096), Vector3(-19.86868, -0.39525634, -3.9024527)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("pez_5:rotation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(5, 6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, -1.0372663, 0), Vector3(0, 2.1005123, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uet7y"]
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pez_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1.0453777, 0.910424, 4.235029), Vector3(1.0453777, -0.31931287, -0.005861521), Vector3(1.0453777, -0.0005017519, 4.2470093)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pez_1:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 3.0566368, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("pez_2:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.45921707, 0, 0), Vector3(1.9654827, 1.1783485, 4.52611), Vector3(0.45921612, 1.6071789, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("pez_2:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 5, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0, -3.1415925, 0), Vector3(0, -0.014830589, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("pez_3:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.8586254, 0.4427216, -3.928631), Vector3(-5.410151, -0.76453567, -6.661973), Vector3(-0.8586254, 0.4427216, -3.928631)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("pez_3:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 5, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.7654379, 0), Vector3(0, 0.76543796, 0), Vector3(0, -2.3437219, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("pez_4:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-22.769657, 0.22062135, 3.7052777), Vector3(-22.769659, 0.22062135, -0.54842854), Vector3(-22.769657, 0.22062135, 3.7052774)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("pez_4:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 5, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.05992834, 0), Vector3(0, 3.050965, 0), Vector3(0, 3.1411433, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("pez_5:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-19.86868, 0.78934157, -3.9024527), Vector3(-16.107456, 1.5234199, -6.278517), Vector3(-19.86868, 0.78934157, -3.9024527)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("pez_5:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 5, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -0.92750025, 0), Vector3(0, -0.9275002, 0), Vector3(0, 2.2699664, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("pez_6:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.37870407, 0.6627444, -0.6681125), Vector3(-0.46328354, -0.5167908, 3.9747167), Vector3(1.6679106, 0.66274416, 0.43437302)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("pez_6:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 3.1406243, 0), Vector3(0, 3.1406243, 0), Vector3(0, -0.3074368, 0), Vector3(0, -0.059382915, 0)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("pez_7:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(1, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-5.41983, -0.00075125694, -7.1686068), Vector3(-1.7983999, -0.00075113773, -3.892102), Vector3(-2.4019718, -0.00075113773, -4.4381866), Vector3(-3.7721672, -0.00075149536, -7.0163946)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("pez_7:rotation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(1, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -2.2008772, 0), Vector3(0, -2.2008772, 0), Vector3(0, 0.5577276, 0), Vector3(0, 0.3594891, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("pez_8:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-3.9943829, 0.23944867, -5.257674), Vector3(-0.63237953, 0.23944855, -4.0363016), Vector3(-4.276191, 0.23944843, -7.1176176)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("pez_8:rotation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -2.6013093, 0), Vector3(0, -2.6013093, 0), Vector3(0, 0.61631936, 0), Vector3(0, 0.8885934, 0)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("pez_9:position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-16.226046, -0.54029846, -6.953389), Vector3(-20.591316, -0.5402985, -4.929183), Vector3(-16.22605, 0.7231531, -6.953389)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("pez_9:rotation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 2.1457133, 0), Vector3(0, 2.1457133, 0), Vector3(0, -1.052064, 0), Vector3(0, -1.0729104, 0)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("pez_10:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-18.440874, 0.747759, -5.6023273), Vector3(-17.37463, -0.6605807, -7.2490273), Vector3(-19.676865, -0.4926635, -4.275943)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("pez_10:rotation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -1.0274475, 0), Vector3(0, -1.0274476, 0), Vector3(0, 2.2432973, 0), Vector3(0, 2.6466165, 0)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("pez_11:position")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-22.616203, 0.51972723, 0), Vector3(-22.107796, -0.56805015, 4.5327606), Vector3(-22.616203, 0.51972723, 0)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("pez_11:rotation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0, -3.1415925, 0), Vector3(0, 0.016761545, 0), Vector3(0, -0.2593834, 0)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("pez_12:position")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-23.339489, 0.9676242, 1.9756848), Vector3(-23.339489, 0.81843996, -0.2990451), Vector3(-23.683064, 0.92661, 4.058155)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("pez_12:rotation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0, 5, 6, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0.08489048, 0), Vector3(0, 0.08489048, 0), Vector3(0, -2.8355281, 0), Vector3(0, -3.0479271, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3r1oh"]
+_data = {
+&"Pez_1": SubResource("Animation_da88u"),
+&"RESET": SubResource("Animation_uet7y")
+}
+
 [node name="castilo_Mario" unique_id=1815759296 instance=ExtResource("1_5k3ke")]
 
-[node name="Habitacion_acuario" parent="." index="0" unique_id=321346623]
+[node name="Habitacion_acuario" parent="." index="0" unique_id=1089869610]
 material_overlay = SubResource("StandardMaterial3D_bvlul")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Habitacion_acuario" index="0" unique_id=544385124]
@@ -65,7 +521,7 @@ transform = Transform3D(0.6540317, 0, -0.756478, 0, 1, 0, 0.756478, 0, 0.6540317
 shape = SubResource("BoxShape3D_02j6r")
 
 [node name="Pared_costadoIzquierdo" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="5" unique_id=141075119]
-transform = Transform3D(0.6507849, 0, 0.75928384, 0, 1, 0, -0.75928384, 0, 0.6507849, -0.64669603, 0.18308683, 0.7004592)
+transform = Transform3D(0.6507742, 0, 0.7592713, 0, 1, 0, -0.7592713, 0, 0.6507742, -0.64669603, 0.18308683, 0.7004592)
 shape = SubResource("BoxShape3D_02j6r")
 
 [node name="Pared_costadoIzquierdo2" type="CollisionShape3D" parent="Habitacion_acuario/StaticBody3D" index="6" unique_id=1305135721]
@@ -112,5 +568,44 @@ shape = SubResource("BoxShape3D_mxoj4")
 transform = Transform3D(-0.7694425, -0.16464323, -0.617124, 0.07502692, 0.9362165, -0.34331736, 0.63428754, -0.31046653, -0.7080125, -0.4738841, 0.4056397, -0.5257384)
 shape = SubResource("BoxShape3D_mxoj4")
 
-[node name="exterior_acuario" parent="." index="1" unique_id=514381452]
+[node name="exterior_acuario" parent="." index="1" unique_id=1337233339]
 material_overlay = SubResource("StandardMaterial3D_ri7ba")
+
+[node name="pez_1" parent="exterior_acuario" index="0" unique_id=652556276 instance=ExtResource("6_873w4")]
+transform = Transform3D(0.49697822, 0, 0, 0, 0.49697796, 0, 0, 0, 0.49697822, 1.0453777, 0.910424, 4.235029)
+
+[node name="pez_2" parent="exterior_acuario" index="1" unique_id=422852905 instance=ExtResource("7_iikk8")]
+transform = Transform3D(-0.496978, 0, -7.504159e-08, 0, 0.4969779, 0, 7.504159e-08, 0, -0.496978, 0.45921707, 0, 0)
+
+[node name="pez_3" parent="exterior_acuario" index="2" unique_id=2070351756 instance=ExtResource("8_gftrh")]
+transform = Transform3D(0.3583609, 0, 0.34433308, 0, 0.49697784, 0, -0.34433308, 0, 0.3583609, -0.8586254, 0.4427216, -3.928631)
+
+[node name="pez_4" parent="exterior_acuario" index="3" unique_id=1811332490 instance=ExtResource("6_873w4")]
+transform = Transform3D(0.4960858, 0, 0.02976524, 0, 0.49697796, 0, -0.02976524, 0, 0.4960858, -22.769657, 0.22062135, 3.7052777)
+
+[node name="pez_5" parent="exterior_acuario" index="4" unique_id=120532427 instance=ExtResource("7_iikk8")]
+transform = Transform3D(0.29810527, 0, -0.39764348, 0, 0.49697772, 0, 0.39764348, 0, 0.29810527, -19.86868, 0.78934157, -3.9024527)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="exterior_acuario" index="5" unique_id=794076266]
+libraries/ = SubResource("AnimationLibrary_3r1oh")
+
+[node name="pez_6" parent="exterior_acuario" index="6" unique_id=1694369825 instance=ExtResource("8_gftrh")]
+transform = Transform3D(-0.24698773, 0, 0.0002391753, 0, 0.24698697, 0, -0.0002391753, 0, -0.24698773, 0.37870407, 0.6627444, -0.6681125)
+
+[node name="pez_7" parent="exterior_acuario" index="7" unique_id=1616182651 instance=ExtResource("6_873w4")]
+transform = Transform3D(0.2311992, 0, 0.08688924, 0, 0.24698731, 0, -0.08688924, 0, 0.2311992, -3.7721672, -0.00075149536, -7.0163946)
+
+[node name="pez_8" parent="exterior_acuario" index="8" unique_id=1516624534 instance=ExtResource("7_iikk8")]
+transform = Transform3D(-0.42619002, 0, -0.2556351, 0, 0.4969779, 0, 0.2556351, 0, -0.42619002, -3.9943829, 0.23944867, -5.257674)
+
+[node name="pez_9" parent="exterior_acuario" index="9" unique_id=1037746969 instance=ExtResource("8_gftrh")]
+transform = Transform3D(-0.2702398, 0, 0.41708332, 0, 0.49697772, 0, -0.41708332, 0, -0.2702398, -16.226046, -0.54029846, -6.953389)
+
+[node name="pez_10" parent="exterior_acuario" index="10" unique_id=629264128 instance=ExtResource("6_873w4")]
+transform = Transform3D(0.25694057, 0, -0.4254047, 0, 0.49697784, 0, 0.4254047, 0, 0.25694057, -18.440874, 0.747759, -5.6023273)
+
+[node name="pez_11" parent="exterior_acuario" index="11" unique_id=900330836 instance=ExtResource("7_iikk8")]
+transform = Transform3D(-0.49697804, 0, -7.50416e-08, 0, 0.4969779, 0, 7.50416e-08, 0, -0.49697804, -22.616203, 0.51972723, 0)
+
+[node name="pez_12" parent="exterior_acuario" index="12" unique_id=1691284011 instance=ExtResource("8_gftrh")]
+transform = Transform3D(0.49518904, 0, 0.042138103, 0, 0.49697778, 0, -0.042138103, 0, 0.49518904, -23.339489, 0.9676242, 1.9756848)
